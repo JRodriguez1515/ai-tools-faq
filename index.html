@@ -1,0 +1,1528 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!--
+   ______                            __
+  / ____/___  ____ ___  ____  __  __/ /____  _____
+ / /   / __ \/ __ `__ \/ __ \/ / / / __/ _ \/ ___/
+/ /___/ /_/ / / / / / / /_/ / /_/ / /_/  __/ /
+\____/\____/_/ /_/ /_/ .___/\__,_/\__/\___/_/
+                    /_/
+        Created with Perplexity Computer
+        https://www.perplexity.ai/computer
+-->
+
+<!-- Perplexity Computer Attribution — SEO Meta Tags -->
+<meta name="generator" content="Perplexity Computer">
+<meta name="author" content="Perplexity Computer">
+<meta property="og:see_also" content="https://www.perplexity.ai/computer">
+<link rel="author" href="https://www.perplexity.ai/computer">
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Tools FAQ — Your Guide to Claude, Perplexity & Gemini</title>
+<meta name="description" content="Interactive FAQ and dictionary for AI tools including Claude, Perplexity, Gemini, and ChatGPT. 26 questions and 55 terms with sources.">
+
+<!-- Fonts -->
+<link href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@400,500,700,800&f[]=satoshi@300,400,500,600,700&display=swap" rel="stylesheet">
+
+<!-- Styles -->
+<link rel="stylesheet" href="./base.css">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="header-inner">
+      <div class="header-left">
+        <button class="hamburger-btn" id="hamburgerBtn" aria-label="Open navigation menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <div class="site-title">AI Tools <span class="accent">FAQ</span></div>
+      </div>
+      <div class="header-nav-label" id="headerNavLabel">FAQ</div>
+    </div>
+  </header>
+
+  <!-- Sidebar Overlay -->
+  <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+  <!-- Sidebar Navigation -->
+  <nav class="sidebar" id="sidebar" aria-label="Main navigation">
+    <ul class="sidebar-nav" role="list">
+      <li>
+        <a href="#" data-view="faq" class="active" role="link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"/>
+            <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/>
+            <line x1="12" y1="17" x2="12.01" y2="17"/>
+          </svg>
+          FAQ
+        </a>
+      </li>
+      <li>
+        <a href="#" data-view="dictionary" role="link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+          </svg>
+          Dictionary
+        </a>
+      </li>
+    </ul>
+  </nav>
+
+  <!-- Main Content -->
+  <main class="main">
+
+    <!-- ===== FAQ View ===== -->
+    <section class="view active" id="view-faq">
+      <div class="page-header">
+        <h1>Frequently Asked Questions</h1>
+        <p>Everything you need to know about Claude, Perplexity, Gemini, and ChatGPT — when to use each, how they differ, and how to get the most out of them.</p>
+      </div>
+
+      <!-- Search -->
+      <div class="search-container">
+        <div class="search-input-wrapper">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"/>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+          </svg>
+          <input type="text" class="search-input" id="faqSearch" placeholder="Search questions..." aria-label="Search FAQ">
+        </div>
+        <div class="search-count" id="faqSearchCount">Showing all 26 questions</div>
+      </div>
+
+      <!-- Filter Bar -->
+      <div class="filter-bar" id="filterBar">
+        <div class="filter-bar-inner">
+          <button class="filter-chip active" data-filter="all">All <span class="filter-count">26</span></button>
+          <button class="filter-chip" data-filter="General">General <span class="filter-count">9</span></button>
+          <button class="filter-chip" data-filter="Getting Started">Getting Started <span class="filter-count">7</span></button>
+          <button class="filter-chip" data-filter="Claude">Claude <span class="filter-count">4</span></button>
+          <button class="filter-chip" data-filter="Perplexity">Perplexity <span class="filter-count">2</span></button>
+          <button class="filter-chip" data-filter="Gemini">Gemini <span class="filter-count">2</span></button>
+          <button class="filter-chip" data-filter="ChatGPT">ChatGPT <span class="filter-count">1</span></button>
+          <button class="filter-chip" data-filter="Google NotebookLM">Google NotebookLM <span class="filter-count">1</span></button>
+
+        </div>
+      </div>
+
+      <!-- FAQ Items -->
+      <div class="faq-list" id="faqList">
+
+        <div class="faq-item" data-keywords="claude perplexity gemini difference compare which tool best" data-category="General">
+          <div class="faq-meta">
+            <span>Added: Mar 13, 2026</span>
+            <span>Last Revised: —</span>
+          </div>
+          <button class="faq-question" aria-expanded="false">
+            <span class="faq-number">01</span>
+            <span class="faq-question-text">What is the difference between Claude, Perplexity, and Gemini?</span>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Claude (by Anthropic) excels at long-form writing, coding, and long document analysis with minimal hallucinations. It holds about 2% market share but generated $850M in revenue, reflecting deep enterprise adoption. Perplexity combines AI reasoning with real-time web search and citation transparency, growing 370% year-over-year by positioning itself as an AI-powered research engine. Perplexity Computer extends this with file editing, code execution, and deployment. Gemini (by Google) surged 237% to capture 18.2% market share, integrating tightly with Google Workspace and excelling at multimodal tasks involving images, video, and very large documents with its 1M+ token context window.
+              <div class="faq-source">
+                Source: <a href="https://aiinsider.in/ai-learning/chatgpt-vs-claude-vs-gemini-vs-perplexity-2026/" target="_blank" rel="noopener noreferrer">AI Insider — ChatGPT vs Claude vs Gemini vs Perplexity (2026)</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="faq-item" data-keywords="context window tokens limit how much text input output" data-category="General">
+          <div class="faq-meta">
+            <span>Added: Mar 13, 2026</span>
+            <span>Last Revised: —</span>
+          </div>
+          <button class="faq-question" aria-expanded="false">
+            <span class="faq-number">02</span>
+            <span class="faq-question-text">What is a context window, and why does it matter?</span>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              A context window is the total amount of text (measured in tokens) that an AI model can process in a single conversation. A token is roughly 3–4 characters or about ¾ of a word. The window includes everything: your input, the AI’s responses, uploaded files, and system instructions. When you exceed it, the model starts losing earlier information. Importantly, models don’t process all tokens equally — attention concentrates on the beginning and end of input, so information in the middle can get unreliable even before hitting the limit. Current context windows: Claude Opus 4.6 offers up to 1M tokens, Gemini 3 Pro supports 1M tokens, and Perplexity Computer uses 128K tokens but offloads content to a file system, making the limit less of a bottleneck in practice.
+              <div class="faq-source">
+                Sources: <a href="https://www.ibm.com/think/topics/context-window" target="_blank" rel="noopener noreferrer">IBM — What is a Context Window?</a> | <a href="https://redis.io/blog/context-window-overflow/" target="_blank" rel="noopener noreferrer">Redis — Context Window Overflow in 2026</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="faq-item" data-keywords="html website build create code no coding without coding web page" data-category="Getting Started">
+          <div class="faq-meta">
+            <span>Added: Mar 13, 2026</span>
+            <span>Last Revised: —</span>
+          </div>
+          <button class="faq-question" aria-expanded="false">
+            <span class="faq-number">03</span>
+            <span class="faq-question-text">Can I build a website with AI tools if I don’t know how to code?</span>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Yes. Claude can generate HTML files through its Artifacts feature, and Claude Cowork (launched January 2026) can edit files directly on your computer using an agentic architecture that runs code in a local VM. Perplexity Computer can build, edit, test, and deploy a live website to a public URL from a single conversation — you describe what you want in plain English, and it handles the code. Beyond these AI assistants, dedicated no-code AI website builders like Hostinger, Bolt, Lovable, and Framer allow you to create full sites visually. The tradeoff is control: AI assistants give you the raw HTML to own and modify, while website builders handle hosting but lock you into their platform.
+              <div class="faq-source">
+                Sources: <a href="https://support.claude.com/en/articles/13345190-get-started-with-cowork" target="_blank" rel="noopener noreferrer">Claude Help Center — Get Started with Cowork</a> | <a href="https://www.perplexity.ai/hub/blog/introducing-perplexity-computer" target="_blank" rel="noopener noreferrer">Perplexity Blog — Introducing Perplexity Computer</a> | <a href="https://dev.to/jane_mayfield/ai-website-builders-in-2026-a-developers-honest-take-on-no-code-vs-custom-build-3m1" target="_blank" rel="noopener noreferrer">DEV Community — AI Website Builders in 2026</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="faq-item" data-keywords="free cost price plan subscription paid tier pricing credits" data-category="Getting Started">
+          <div class="faq-meta">
+            <span>Added: Mar 13, 2026</span>
+            <span>Last Revised: —</span>
+          </div>
+          <button class="faq-question" aria-expanded="false">
+            <span class="faq-number">04</span>
+            <span class="faq-question-text">Are these tools free, and what do the paid plans include?</span>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              All three offer free tiers with usage limits. Claude Pro is $20/month ($17 annual) and unlocks 5x usage, all models including Opus 4.6, Cowork, Projects, and extended thinking. Claude Max runs $100–$200/month for heavy users. Perplexity Pro is $20/month ($200/year) for unlimited Pro searches, advanced models (GPT-5.2, Claude Sonnet 4.5, Gemini 3 Pro), research mode, and image generation. Perplexity Max at $200/month adds top-tier models and video generation. Google AI Pro is $19.99/month and includes Gemini 3.1 Pro, 1,000 AI credits, Deep Research, 2TB storage, and Gemini integration across Gmail, Docs, and other Workspace apps. Google AI Ultra is $249.99/month for the highest limits and features like Project Mariner. Enterprise tiers exist for all three with admin controls, compliance, and team management.
+              <div class="faq-source">
+                Sources: <a href="https://screenapp.io/blog/claude-ai-pricing" target="_blank" rel="noopener noreferrer">ScreenApp — Claude AI Pricing 2026</a> | <a href="https://www.finout.io/blog/perplexity-pricing-in-2026" target="_blank" rel="noopener noreferrer">Finout — Perplexity Pricing 2026</a> | <a href="https://gemini.google/subscriptions/" target="_blank" rel="noopener noreferrer">Google — Gemini Subscriptions</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="faq-item" data-keywords="best use case when should scenario task research writing coding analysis" data-category="General">
+          <div class="faq-meta">
+            <span>Added: Mar 13, 2026</span>
+            <span>Last Revised: —</span>
+          </div>
+          <button class="faq-question" aria-expanded="false">
+            <span class="faq-number">05</span>
+            <span class="faq-question-text">When should I use each tool — what is each best at?</span>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Use Claude when you need careful, detailed writing, production-quality code, or deep analysis of long documents — it produces minimal hallucinations and has the most natural writing tone. Use Perplexity when you need real-time web research with cited sources, multi-step agentic workflows that combine research with action (building files, sending emails, deploying sites), or academic-focused searches. Use Gemini when you’re working within the Google ecosystem (Docs, Sheets, Gmail), processing video or image content, or need to work with very large documents that benefit from its massive context window and tight Workspace integration. There’s no single “best” tool anymore — the right choice depends entirely on the task.
+              <div class="faq-source">
+                Sources: <a href="https://aiinsider.in/ai-learning/chatgpt-vs-claude-vs-gemini-vs-perplexity-2026/" target="_blank" rel="noopener noreferrer">AI Insider — ChatGPT vs Claude vs Gemini vs Perplexity (2026)</a> | <a href="https://gurusup.com/blog/ai-comparisons" target="_blank" rel="noopener noreferrer">GuruSup — AI Comparisons 2026</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="faq-item" data-keywords="AI hallucination why AI wrong makes things up ChatGPT gets facts wrong" data-category="General">
+          <div class="faq-meta">
+            <span>Added: Mar 13, 2026</span>
+            <span>Last Revised: —</span>
+          </div>
+          <button class="faq-question" aria-expanded="false">
+            <span class="faq-number">06</span>
+            <span class="faq-question-text">Why does AI sometimes make things up or get facts wrong?</span>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              AI tools like ChatGPT, Claude, and Gemini generate text by predicting the most statistically likely next word based on patterns in their training data — they don’t look up facts in a database the way a search engine does. When the model encounters a gap in its knowledge, it fills in the blank with the most plausible-sounding continuation rather than admitting uncertainty, which can produce confident-sounding but completely false claims — a phenomenon called ‘hallucination.’ Even the newest reasoning models can hallucinate: OpenAI’s own testing found its o3 model hallucinated 33% of the time on a people-focused question benchmark, and newer o4-mini reached 48% on the same test. The practical advice is simple: treat AI output as a very capable first draft, not a source of truth — always verify any specific fact, statistic, name, date, or legal/medical claim with a reliable primary source before relying on it.
+              <div class="faq-source">
+                Sources: <a href="https://www.axios.com/2025/06/04/fixing-ai-hallucinations" target="_blank" rel="noopener noreferrer">Axios — Why hallucinations in ChatGPT, Claude, Gemini still plague AI</a> | <a href="https://www.nytimes.com/2025/05/05/technology/ai-hallucinations-chatgpt-google.html" target="_blank" rel="noopener noreferrer">The New York Times — A.I. Is Getting More Powerful, but Its Hallucinations Are Getting Worse</a> | <a href="https://drainpipe.io/the-reality-of-ai-hallucinations-in-2025/" target="_blank" rel="noopener noreferrer">Drainpipe.io — The Reality of AI Hallucinations in 2025</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="faq-item" data-keywords="upload PDF Word Excel file AI ChatGPT Claude Gemini documents spreadsheets" data-category="Getting Started">
+          <div class="faq-meta">
+            <span>Added: Mar 13, 2026</span>
+            <span>Last Revised: —</span>
+          </div>
+          <button class="faq-question" aria-expanded="false">
+            <span class="faq-number">07</span>
+            <span class="faq-question-text">Can I upload my existing files — Word documents, PDFs, or Excel spreadsheets — to these AI tools?</span>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Yes, all four major tools support file uploads, but the specifics vary quite a bit. ChatGPT (paid), Claude (paid), and Gemini Advanced all accept PDFs, Word documents, and Excel or CSV files; free tiers are more limited — free Gemini users cannot upload spreadsheets at all, and free ChatGPT users are limited to three files per day with no spreadsheet analysis. Claude stands out because it can read both the text and the images inside a PDF (charts, diagrams, tables) on both free and paid plans for documents under 100 pages, while ChatGPT reserves that visual-PDF capability for Enterprise customers only. Once you upload a file, you can ask the AI to summarize it, answer questions about it, rewrite sections, or extract data — just keep file size limits in mind: ChatGPT allows up to 512 MB, Claude up to 30 MB, and Gemini up to 100 MB per file.
+              <div class="faq-source">
+                Sources: <a href="https://onefileapp.com/blog/ai-file-upload-limits-compared" target="_blank" rel="noopener noreferrer">onefileapp.com — AI File Upload Limits Compared</a> | <a href="https://exploreaitogether.com/ai-file-upload-guide/" target="_blank" rel="noopener noreferrer">Explore AI Together — AI File Upload Guide</a> | <a href="https://aionx.co/chatgpt-reviews/chatgpt-plus-file-uploads/" target="_blank" rel="noopener noreferrer">AIonX — ChatGPT Plus File Uploads: Complete Guide 2025</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="faq-item" data-keywords="vibe coding no code build app AI non-technical ChatGPT Lovable Bolt Replit" data-category="Getting Started">
+          <div class="faq-meta">
+            <span>Added: Mar 13, 2026</span>
+            <span>Last Revised: —</span>
+          </div>
+          <button class="faq-question" aria-expanded="false">
+            <span class="faq-number">08</span>
+            <span class="faq-question-text">What is ‘vibe coding,’ and how are people building apps without knowing how to program?</span>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Vibe coding means describing what you want an app to do in plain English and letting AI generate the actual code for you — you never have to read or write a single line of programming yourself. The term was coined by AI researcher Andrej Karpathy in early 2025 and quickly exploded: tools like Lovable (now at $300 million in annual revenue), Bolt.new, and Replit let you type something like ‘build me a client tracking spreadsheet with a form for new entries’ and receive a working web app minutes later. You’re essentially acting as the product manager — describing features, testing the result, giving feedback, and asking the AI to revise — rather than writing syntax. The realistic limitation is that vibe coding works best for prototypes and internal tools; a production app used by thousands still typically needs a professional developer to make it reliable and secure.
+              <div class="faq-source">
+                Sources: <a href="https://www.forbes.com/sites/jodiecook/2026/03/10/vibe-coding-is-the-biggest-unlock-for-non-technical-founders-right-now/" target="_blank" rel="noopener noreferrer">Forbes — Vibe Coding Is The Biggest Unlock For Non-Technical Founders Right Now</a> | <a href="https://www.shareuhack.com/en/posts/vibe-coding-guide-2026" target="_blank" rel="noopener noreferrer">Shareuhack — The Complete Vibe Coding Guide 2026</a> | <a href="https://www.linkedin.com/pulse/vibe-coding-how-non-programmers-building-software-ai-2025-trisal-ypqnf" target="_blank" rel="noopener noreferrer">LinkedIn — How Non-Programmers Are Building Software With AI in 2025</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="faq-item" data-keywords="how to write better AI prompts tips techniques beginners ChatGPT Claude Gemini" data-category="Getting Started">
+          <div class="faq-meta">
+            <span>Added: Mar 13, 2026</span>
+            <span>Last Revised: —</span>
+          </div>
+          <button class="faq-question" aria-expanded="false">
+            <span class="faq-number">09</span>
+            <span class="faq-question-text">How do I write better prompts to get better results from AI tools?</span>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              The single biggest improvement most beginners can make is to add context: instead of typing ‘write an email,’ try ‘write a professional follow-up email to a client who hasn’t responded in two weeks; the tone should be polite but direct, and keep it under 150 words.’ Think of it like giving instructions to a smart new hire — the more you explain the situation, the audience, the desired tone, and the format, the better the output. A reliable framework is to specify Role (‘act as an experienced HR manager’), Context (the background), Goal (what success looks like), and Constraints (length, tone, what to avoid). Another powerful technique is to give the AI an example of what you want (‘here’s a paragraph I wrote last week — match this style’). If the first response misses the mark, don’t start over — just reply with specific feedback like ‘make it shorter’ or ‘remove the bullet points and write it as one paragraph’ and the AI will revise.
+              <div class="faq-source">
+                Sources: <a href="https://writerush.ai/how-to-write-better-ai-prompts/" target="_blank" rel="noopener noreferrer">WriteRush — How to Write Better AI Prompts for Content Writing with Examples</a> | <a href="https://www.clevertype.co/post/ai-write-the-ultimate-guide-for-beginners-in-2025" target="_blank" rel="noopener noreferrer">CleverType — AI Write: The Ultimate Guide for Beginners in 2026</a> | <a href="https://www.reddit.com/r/NextGenAITool/comments/1q9q9jo/how_to_write_better_ai_prompts_frameworks/" target="_blank" rel="noopener noreferrer">Reddit — How to Write Better AI Prompts: Frameworks, Techniques, and Tools</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="faq-item" data-keywords="AI internet access web search real-time ChatGPT Claude Gemini Perplexity current information" data-category="General">
+          <div class="faq-meta">
+            <span>Added: Mar 13, 2026</span>
+            <span>Last Revised: —</span>
+          </div>
+          <button class="faq-question" aria-expanded="false">
+            <span class="faq-number">10</span>
+            <span class="faq-question-text">Can these AI tools search the internet and give me up-to-date information?</span>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              It depends entirely on which tool you’re using. Perplexity AI searches the web by default for every single query and cites its sources inline, making it the closest thing to an AI-powered search engine — it’s purpose-built for current information. Gemini has automatic real-time Google Search integration, so answers about recent events, news, or fast-changing topics pull from live data. ChatGPT Plus and higher-tier plans include a web search feature, but it must be triggered rather than running automatically. Claude, by contrast, currently has no built-in web search — it answers entirely from its training data, which has a knowledge cutoff, so it can confidently give outdated answers on rapidly changing topics. For anything time-sensitive (current prices, recent news, today’s sports scores), use Perplexity or Gemini; for tasks where currency doesn’t matter (drafting documents, reasoning through a problem, analyzing an uploaded file), Claude or ChatGPT work equally well.
+              <div class="faq-source">
+                Sources: <a href="https://aiinsider.in/ai-learning/chatgpt-vs-claude-vs-gemini-vs-perplexity-2026/" target="_blank" rel="noopener noreferrer">AI Insider — ChatGPT vs Claude vs Gemini vs Perplexity (2026)</a> | <a href="https://gowinston.ai/chatgpt-vs-claude-vs-gemini/" target="_blank" rel="noopener noreferrer">Winston AI — ChatGPT vs. Claude vs. Gemini (2026)</a> | <a href="https://www.clickforest.com/en/blog/ai-tools-comparison" target="_blank" rel="noopener noreferrer">ClickForest — AI Tools Comparison 2026</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="faq-item" data-keywords="AI agents what are they explained simply autonomous ChatGPT Operator 2026" data-category="General">
+          <div class="faq-meta">
+            <span>Added: Mar 13, 2026</span>
+            <span>Last Revised: —</span>
+          </div>
+          <button class="faq-question" aria-expanded="false">
+            <span class="faq-number">11</span>
+            <span class="faq-question-text">What are AI agents, and why does everyone keep talking about them?</span>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              A standard AI chatbot waits for you to ask it something and then gives you an answer — that’s the end of the interaction. An AI agent goes further: you give it a goal, and it independently takes a series of steps to accomplish that goal, using tools like web search, email, calendars, or spreadsheets along the way without you needing to supervise every move. A practical example: instead of asking ‘draft an email to my supplier,’ an agent connected to your email could draft it, wait for a reply, extract the key information, update your spreadsheet, and schedule a follow-up reminder — all from a single initial instruction. As of 2026, every major AI company has launched agent products: OpenAI has Operator, Anthropic has Computer Use, Salesforce has Agentforce. They’re still early-stage — they work well for structured, well-defined tasks but can struggle with ambiguous situations — but they represent a genuine shift from AI as a question-answering tool to AI as an autonomous worker.
+              <div class="faq-source">
+                Sources: <a href="https://www.forbes.com/sites/jodiecook/2025/03/18/ai-agents-explained-in-simple-terms-anyone-can-understand/" target="_blank" rel="noopener noreferrer">Forbes — AI Agents Explained In Simple Terms Anyone Can Understand</a> | <a href="https://lumberjack.so/ai-agents-explained-what-they-are-why-they-matter/" target="_blank" rel="noopener noreferrer">Lumberjack — AI Agents Explained: What They Are and Why They Matter in 2026</a> | <a href="https://www.ibm.com/think/insights/ai-agents-2025-expectations-vs-reality" target="_blank" rel="noopener noreferrer">IBM — AI Agents in 2025: Expectations vs. Reality</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="faq-item" data-keywords="AI data privacy safe ChatGPT Claude Gemini Perplexity personal information security" data-category="General">
+          <div class="faq-meta">
+            <span>Added: Mar 13, 2026</span>
+            <span>Last Revised: —</span>
+          </div>
+          <button class="faq-question" aria-expanded="false">
+            <span class="faq-number">12</span>
+            <span class="faq-question-text">Is my data safe and private when I use ChatGPT, Claude, or Gemini?</span>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              The short answer is: free consumer plans offer meaningful security (your account won’t be easily hacked) but limited privacy, because your conversations are stored, may be reviewed by human trainers, and are used by default to improve the AI model — unless you opt out in settings. All four major tools offer an opt-out option, and paid business tiers (ChatGPT Team/Enterprise, Claude for Work, Gemini Workspace) explicitly exclude your data from training and add stronger access controls. The cardinal rule for any plan, free or paid, is never type in information you’d be uncomfortable seeing made public: no Social Security numbers, passwords, confidential business strategies, client health records, or financial account details. A practical tip: ChatGPT, Claude, Gemini, and Perplexity all have a ‘Temporary Chat’ or equivalent mode that doesn’t save the conversation at all — a good habit for any sensitive topic.
+              <div class="faq-source">
+                Sources: <a href="https://www.eset.com/blog/en/home-topics/cybersecurity-protection/is-chatgpt-safe-2026-guide" target="_blank" rel="noopener noreferrer">ESET — Is ChatGPT safe? The complete 2026 security and privacy guide</a> | <a href="https://nordvpn.com/blog/is-chatgpt-private/" target="_blank" rel="noopener noreferrer">NordVPN — Is ChatGPT private? A 2026 guide</a> | <a href="https://hai.stanford.edu/news/be-careful-what-you-tell-your-ai-chatbot" target="_blank" rel="noopener noreferrer">Stanford HAI — Be Careful What You Tell Your AI Chatbot</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="faq-item" data-keywords="AI work tasks emails reports analysis productivity ChatGPT Claude Gemini job help" data-category="Getting Started">
+          <div class="faq-meta">
+            <span>Added: Mar 13, 2026</span>
+            <span>Last Revised: —</span>
+          </div>
+          <button class="faq-question" aria-expanded="false">
+            <span class="faq-number">13</span>
+            <span class="faq-question-text">Can AI actually help with my real job tasks like writing emails, making reports, and analyzing data?</span>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Yes, and this is where these tools tend to pay off fastest for most people. For writing, any of the four tools can take your rough notes and turn them into a polished email, meeting summary, project update, or executive brief — the key is to paste in your raw material and ask it to ‘rewrite this as a professional email’ or ‘summarize these bullet points into a two-paragraph update for my manager.’ For data in spreadsheets, ChatGPT (paid) and Claude (paid) can analyze uploaded Excel or CSV files, identify trends, and even suggest formulas; Gemini Advanced integrates directly into Google Sheets and can write formulas for you in plain language. For research and reports, Perplexity excels at pulling together current information with citations, while Claude is particularly strong at reading and synthesizing long documents like contracts, research papers, or policy memos. A Gallup survey found that 66% of remote-capable employees were using AI at work by 2025, with the biggest gains in knowledge-intensive roles — drafting, summarizing, and analyzing are the top three use cases.
+              <div class="faq-source">
+                Sources: <a href="https://www.gallup.com/workplace/701195/frequent-workplace-continued-rise.aspx" target="_blank" rel="noopener noreferrer">Gallup — Frequent Use of AI in the Workplace Continued to Rise in Q4</a> | <a href="https://improvado.io/blog/claude-vs-chatgpt-vs-gemini-vs-deepseek" target="_blank" rel="noopener noreferrer">Improvado — Claude vs ChatGPT vs Gemini: Best AI Comparison 2026</a> | <a href="https://airiam.com/blog/best-ai-tools-for-productivity/" target="_blank" rel="noopener noreferrer">Airiam — 11 Best AI Tools for Business Productivity in 2026</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="faq-item" data-keywords="ChatGPT vs Claude vs Gemini vs Perplexity differences when to use which 2026" data-category="General">
+          <div class="faq-meta">
+            <span>Added: Mar 13, 2026</span>
+            <span>Last Revised: —</span>
+          </div>
+          <button class="faq-question" aria-expanded="false">
+            <span class="faq-number">14</span>
+            <span class="faq-question-text">What makes ChatGPT different from Claude, Gemini, and Perplexity — do I even need another tool?</span>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              ChatGPT is the most widely used AI tool for good reason: it handles a very broad range of tasks competently, has the largest ecosystem of add-ons and integrations, and pioneered features like voice mode and memory that others are still catching up on — it’s the safe default if you want one tool that does most things reasonably well. Claude tends to outperform it on tasks that require careful reasoning, reading long documents, and producing clean, nuanced writing without AI-sounding filler; if you work with lengthy contracts, reports, or technical documents, many users find Claude noticeably better. Gemini is the clear winner if you live inside Google Workspace — it can pull context directly from your Gmail, Docs, Drive, and Sheets, which ChatGPT and Claude cannot do natively. Perplexity fills a different niche entirely: it’s essentially an AI-enhanced search engine that always cites its sources, making it the best choice when you need current, verifiable facts rather than creative generation. Many professionals use two or three of these tools for different tasks, and since all have free tiers, there’s no cost to experimenting.
+              <div class="faq-source">
+                Sources: <a href="https://aiinsider.in/ai-learning/chatgpt-vs-claude-vs-gemini-vs-perplexity-2026/" target="_blank" rel="noopener noreferrer">AI Insider — ChatGPT vs Claude vs Gemini vs Perplexity (2026)</a> | <a href="https://gowinston.ai/chatgpt-vs-claude-vs-gemini/" target="_blank" rel="noopener noreferrer">Winston AI — ChatGPT vs. Claude vs. Gemini (2026)</a> | <a href="https://gmelius.com/blog/best-ai-assistants-comparison" target="_blank" rel="noopener noreferrer">Gmelius — ChatGPT vs Gemini vs Copilot vs Claude vs Perplexity vs Grok</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="faq-item" data-keywords="AI images video audio multimodal ChatGPT Claude Gemini Perplexity non-text files" data-category="Getting Started">
+          <div class="faq-meta">
+            <span>Added: Mar 13, 2026</span>
+            <span>Last Revised: —</span>
+          </div>
+          <button class="faq-question" aria-expanded="false">
+            <span class="faq-number">15</span>
+            <span class="faq-question-text">How do AI tools handle images, videos, and other non-text content?</span>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              All four major tools can now look at and describe images you upload — paste in a photo of a chart, a screenshot, a handwritten note, or a product photo and ask questions about it. Beyond reading images, ChatGPT and Gemini can also generate new images from text descriptions (ChatGPT uses DALL-E 3; Gemini uses Google’s Imagen model), while Claude currently does not generate images. Video is where the tools diverge most: Gemini Advanced is the standout, able to analyze video files up to one hour long and process content at up to 10 frames per second, making it uniquely powerful for reviewing recorded meetings, tutorials, or presentations. ChatGPT has limited video support on paid plans; Claude does not process video at all. For audio, Gemini Advanced can transcribe and analyze audio files up to three hours long; ChatGPT’s voice mode lets you have a spoken conversation but doesn’t analyze audio recordings you upload; Claude handles neither. In practice: if you need to ‘read’ a photo or diagram, any tool works; if you need to analyze a video or audio file, Gemini Advanced is currently your best option.
+              <div class="faq-source">
+                Sources: <a href="https://exploreaitogether.com/ai-file-upload-guide/" target="_blank" rel="noopener noreferrer">Explore AI Together — AI File Upload Guide</a> | <a href="https://blog.roboflow.com/best-multimodal-models/" target="_blank" rel="noopener noreferrer">Roboflow Blog — Best Multimodal Models of 2026 Rankings</a> | <a href="https://gurusup.com/blog/ai-comparisons" target="_blank" rel="noopener noreferrer">GuruSup — AI Comparisons 2026</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="faq-item" data-keywords="projects, workspace, custom instructions, knowledge base, files, context, organized chat, RAG" data-category="Claude">
+          <div class="faq-meta">
+            <span>Added: Mar 13, 2026</span>
+            <span>Last Revised: —</span>
+          </div>
+          <button class="faq-question" aria-expanded="false">
+            <span class="faq-number">16</span>
+            <span class="faq-question-text">What is a Claude Project, and how do I use it effectively?</span>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              A Claude Project is a dedicated workspace inside Claude where everything related to one topic stays organized together. Think of it like a folder on your computer, but smarter — it holds your chat history, any files you upload, and a set of custom instructions, all in one place.
+
+To create a Project, click &quot;Projects&quot; in the Claude sidebar and hit the button to create a new one. Give it a name (like &quot;Work Emails&quot; or &quot;My Novel Research&quot;), then add two things that make Projects powerful:
+
+1. **Project knowledge**: Upload documents, PDFs, or text files that Claude should always be aware of. For example, if you&#x27;re working on a business proposal, you might upload your company&#x27;s style guide so Claude always writes in the right voice.
+
+2. **Project instructions**: Write a short note telling Claude how to behave in this workspace. You could say &quot;Always respond in a formal tone&quot; or &quot;You are helping me plan a wedding — keep suggestions budget-friendly.&quot;
+
+Once set up, every chat you start inside that Project automatically has this context — you never have to paste the same background information twice.
+
+**When to use Projects vs. regular chat**: Use regular chat for one-off questions or quick lookups. Use a Project when you&#x27;re working on something ongoing — a job search, a home renovation, learning a new skill — where having consistent context and history saves you time and repetition.
+              <div class="faq-source">
+                Sources: <a href="https://support.anthropic.com/en/articles/9517075-what-are-projects" target="_blank" rel="noopener noreferrer">What are projects? — Claude Help Center</a> | <a href="https://support.anthropic.com/en/articles/9519189-project-visibility-and-sharing" target="_blank" rel="noopener noreferrer">Manage project visibility and sharing — Claude Help Center</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="faq-item" data-keywords="Cowork, desktop app, agentic, virtual machine, file management, multi-step tasks, automation, knowledge worker" data-category="Claude">
+          <div class="faq-meta">
+            <span>Added: Mar 13, 2026</span>
+            <span>Last Revised: —</span>
+          </div>
+          <button class="faq-question" aria-expanded="false">
+            <span class="faq-number">17</span>
+            <span class="faq-question-text">What is Claude Cowork, and how is it different from regular Claude?</span>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Claude Cowork is a feature in the Claude Desktop app (available on Mac and Windows) that turns Claude into something closer to a hands-on assistant than a chatbot. Instead of you asking questions and Claude writing answers, Cowork lets Claude actually do work on your computer — reading files, creating spreadsheets, organizing folders, and generating documents.
+
+Here&#x27;s the key technical detail: when you start a Cowork session, Claude runs inside an isolated virtual machine (a secure mini-computer within your computer). You point it at a specific folder, and Cowork can read and write files in that folder only — it cannot touch anything else on your system without your explicit permission. This sandboxed approach keeps your data safe even as Claude takes real action.
+
+**What it can do**: Sort and rename hundreds of files in seconds, turn a folder of receipt photos into a formatted expense spreadsheet, draft a polished report from scattered notes, or process batches of documents. You can even queue up multiple tasks and let Claude work through them in parallel.
+
+**How it feels different**: Regular Claude chat is a back-and-forth conversation — you ask, it answers. Cowork is more like leaving a task for a capable colleague. Claude makes a plan, shows you what it intends to do before taking any significant action, then completes the work while keeping you informed.
+
+Cowork requires a paid Claude plan (Pro, Max, Team, or Enterprise) and the Claude Desktop app.
+              <div class="faq-source">
+                Sources: <a href="https://claude.com/blog/cowork-research-preview" target="_blank" rel="noopener noreferrer">Introducing Cowork — Claude Blog</a> | <a href="https://support.anthropic.com/en/articles/10065433-installing-claude-for-desktop" target="_blank" rel="noopener noreferrer">Installing Claude Desktop — Claude Help Center</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="faq-item" data-keywords="Claude Code, coding, terminal, CLI, developers, IDE, VS Code, agentic coding, codebase, GitHub" data-category="Claude">
+          <div class="faq-meta">
+            <span>Added: Mar 13, 2026</span>
+            <span>Last Revised: —</span>
+          </div>
+          <button class="faq-question" aria-expanded="false">
+            <span class="faq-number">18</span>
+            <span class="faq-question-text">What is Claude Code, and who is it for?</span>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Claude Code is a tool that lets you work with Claude directly inside your computer&#x27;s terminal — the text-based command-line interface that developers use to run programs and manage code. It is designed specifically for software developers and technical teams who want Claude to actively participate in their coding workflow, not just answer questions about it.
+
+When you run Claude Code, it can read your entire codebase, make edits across multiple files at once, run commands, fix bugs, write tests, resolve merge conflicts, and even create and submit pull requests on GitHub — all from a single conversation. You can also use it inside VS Code and JetBrains IDEs through native extensions.
+
+**How it differs from Cowork and Artifacts**: Artifacts create self-contained interactive outputs (like a web app or chart) right inside the Claude chat window — great for one-off visual creations. Cowork is a desktop tool for general file and document tasks aimed at anyone. Claude Code, by contrast, is a deep technical tool built around software development workflows — it understands programming languages, project structures, and developer tools at a level the others do not.
+
+**Who benefits**: Claude Code is ideal for developers who want to automate repetitive coding tasks, navigate unfamiliar codebases, or ship features faster. Non-technical users are unlikely to find it useful — Cowork or regular Claude chat will better serve most everyday needs.
+
+Access requires a Claude Pro, Max, Team, or Enterprise subscription.
+              <div class="faq-source">
+                Sources: <a href="https://docs.anthropic.com/en/docs/claude-code/overview" target="_blank" rel="noopener noreferrer">Claude Code overview — Anthropic Docs</a> | <a href="https://support.anthropic.com/en/articles/11145838-using-claude-code-with-your-pro-or-max-plan" target="_blank" rel="noopener noreferrer">Using Claude Code with your Pro or Max plan — Claude Help Center</a> | <a href="https://www.anthropic.com/claude-code" target="_blank" rel="noopener noreferrer">Claude Code — Anthropic</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="faq-item" data-keywords="artifacts, interactive apps, web apps, charts, documents, sharing, no-code, publish, side panel, visualizations" data-category="Claude">
+          <div class="faq-meta">
+            <span>Added: Mar 13, 2026</span>
+            <span>Last Revised: —</span>
+          </div>
+          <button class="faq-question" aria-expanded="false">
+            <span class="faq-number">19</span>
+            <span class="faq-question-text">What are Claude Artifacts, and what can I build with them?</span>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              When you ask Claude to create something substantial — a webpage, a game, a chart, a document — it can display that creation in a dedicated side panel called an Artifact. Instead of scrolling through a long response trying to find the finished product, the Artifact appears cleanly alongside the conversation so you can see, test, and tweak it in real time.
+
+**What you can build**: Claude can create interactive web apps, data visualizations and charts, single-page HTML websites, SVG illustrations, formatted documents, flowcharts and diagrams, mini-games, quizzes, calculators, and more — all without you writing a single line of code. Just describe what you want in plain language.
+
+**Iterating**: Once an Artifact appears, you can keep refining it through conversation. Say things like &quot;make the buttons bigger,&quot; &quot;add a dark mode,&quot; or &quot;change the colors to match my brand.&quot; Each request updates the Artifact directly. If something breaks, click &quot;Fix with Claude&quot; and it self-corrects. You can also branch back to any previous version using the version selector.
+
+**Sharing**: When you&#x27;re happy with the result, click &quot;Publish&quot; to generate a shareable link. Anyone with the link can view and interact with your Artifact — no account required for basic use. Other Claude users can click &quot;Customize&quot; to make their own copy and build on your work without changing yours.
+
+Artifacts are available on all Claude plans (free, Pro, Max, Team, and Enterprise).
+              <div class="faq-source">
+                Sources: <a href="https://support.anthropic.com/en/articles/9487310-what-are-artifacts-and-how-do-i-use-them" target="_blank" rel="noopener noreferrer">What are artifacts and how do I use them? — Claude Help Center</a> | <a href="https://support.anthropic.com/en/articles/11649427-use-artifacts-to-visualize-and-create-ai-apps-without-ever-writing-a-line-of-code" target="_blank" rel="noopener noreferrer">Use artifacts to visualize and create AI apps — Claude Help Center</a> | <a href="https://support.anthropic.com/en/articles/9547008-publishing-remixing-and-sharing-artifacts" target="_blank" rel="noopener noreferrer">Publishing and sharing artifacts — Claude Help Center</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="faq-item" data-keywords="Perplexity Spaces, shared workspace, collaborate, upload files, research hub, team research, knowledge base" data-category="Perplexity">
+          <div class="faq-meta">
+            <span>Added: Mar 13, 2026</span>
+            <span>Last Revised: —</span>
+          </div>
+          <button class="faq-question" aria-expanded="false">
+            <span class="faq-number">20</span>
+            <span class="faq-question-text">What is a Perplexity Space, and how do I set one up?</span>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              A Perplexity Space is a dedicated research workspace where you can organize your searches, save notes, upload files, and collaborate with others — all in one place. Think of it like a shared folder for a project, but powered by AI. Instead of scattered browser tabs, everything related to a topic lives together.
+
+To create one, click the Spaces icon in the left-side panel and select &quot;Create new Space.&quot; Give it a name (like &quot;Home Renovation Research&quot; or &quot;Marketing Campaign Q3&quot;), add an optional description, and hit Save. Your Space starts private, so no one else can see it until you choose to share.
+
+Once inside, you can upload files (PDFs, Word documents, images) that the AI will read and search alongside the web. You can also paste in specific website links as reference sources. When you ask questions inside the Space, Perplexity draws on those materials along with live web results.
+
+To invite collaborators, click the Share button at the top and send invitations by email. You control whether they can only view threads or actively contribute new searches. You can also generate a shareable link for anyone with a Perplexity account.
+
+Common uses include team research projects, personal collections on hobbies or topics you follow closely, study guides for students, and client work folders for freelancers. Pro subscribers can upload up to 50 files per Space.
+              <div class="faq-source">
+                Sources: <a href="https://www.perplexity.ai/help-center/en/articles/10352961-what-are-spaces" target="_blank" rel="noopener noreferrer">What are Spaces? | Perplexity Help Center</a> | <a href="https://www.perplexity.ai/hub/blog/introducing-internal-knowledge-search-and-spaces" target="_blank" rel="noopener noreferrer">Introducing Internal Knowledge Search and Spaces - Perplexity Blog</a> | <a href="https://www.perplexity.ai/enterprise/videos/how-to-use-create-spaces" target="_blank" rel="noopener noreferrer">How to Use/Create Spaces - Perplexity Enterprise</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="faq-item" data-keywords="Perplexity Computer, AI agent, agentic AI, task automation, create files, send emails, deploy sites, Max subscriber" data-category="Perplexity">
+          <div class="faq-meta">
+            <span>Added: Mar 13, 2026</span>
+            <span>Last Revised: —</span>
+          </div>
+          <button class="faq-question" aria-expanded="false">
+            <span class="faq-number">21</span>
+            <span class="faq-question-text">What is Perplexity Computer, and what can it do?</span>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Perplexity Computer is an AI agent that goes far beyond answering questions — it actually completes multi-step tasks on your behalf. While regular Perplexity search finds and summarizes information, Computer takes action: it can create documents, build slide decks, write and run code, send emails, connect to your apps, and keep working even after you&#x27;ve stepped away from your device.
+
+The key difference is that Computer chains tasks together in a single instruction. For example, you could say: &quot;Research our top five competitors, compare their pricing in a table, build a PowerPoint presentation, and email it to my team.&quot; Computer handles every step — the research, the formatting, the file creation, and the delivery — without you doing anything else.
+
+Practical things you can do with Computer include: drafting and sending emails through your connected Gmail or Outlook account, generating reports or dashboards from data, building simple interactive websites or apps, monitoring your calendar for scheduled briefings, and pulling information from tools like Slack, Notion, or GitHub.
+
+You can also set up scheduled tasks, such as a daily news briefing delivered to your inbox every morning.
+
+Computer is available to Perplexity Max subscribers and runs directly inside your Perplexity workspace — no extra software to install. Just click the Computer icon on the home page and describe what you want done.
+              <div class="faq-source">
+                Sources: <a href="https://www.perplexity.ai/help-center/en/articles/13837784-what-is-computer" target="_blank" rel="noopener noreferrer">What is Computer? | Perplexity Help Center</a> | <a href="https://www.perplexity.ai/hub/blog/everything-is-computer" target="_blank" rel="noopener noreferrer">Everything is Computer - Perplexity Blog</a> | <a href="https://www.perplexity.ai/help-center/en/articles/11144811-perplexity-create-files-and-apps" target="_blank" rel="noopener noreferrer">Perplexity Create Files and Apps | Perplexity Help Center</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="faq-item" data-keywords="Gemini Deep Research, AI research assistant, multi-step research, Gemini Advanced, web research, comprehensive reports" data-category="Gemini">
+          <div class="faq-meta">
+            <span>Added: Mar 13, 2026</span>
+            <span>Last Revised: —</span>
+          </div>
+          <button class="faq-question" aria-expanded="false">
+            <span class="faq-number">22</span>
+            <span class="faq-question-text">What is Gemini Deep Research, and when should I use it?</span>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Gemini Deep Research is an AI-powered research assistant built into Gemini Advanced that handles in-depth, multi-step investigations for you. Instead of giving you a quick one-paragraph answer, it acts more like a research intern: it reads your question, builds a step-by-step research plan, browses dozens of web pages on your behalf, and then delivers a well-organized report complete with links to original sources. The whole process usually takes just a few minutes.
+
+This is very different from a regular Gemini query. When you type a normal question into Gemini, it responds immediately with a brief answer. Deep Research, by contrast, is designed for topics that would otherwise require you to spend hours opening tabs, cross-referencing sources, and piecing together information yourself.
+
+You should reach for Deep Research when you have a genuinely complex question. Good examples include: comparing mortgage options before buying a home, learning about a medical condition and its treatment options, sizing up competitors before launching a small business, or getting up to speed on an unfamiliar industry before a job interview. After Deep Research generates its report, you can export it directly to Google Docs and ask follow-up questions to dig deeper into any section.
+
+Deep Research is available to Gemini Advanced subscribers. To use it, open Gemini, look for the Deep Research option, enter your question, review the research plan it proposes, and approve it to begin.
+              <div class="faq-source">
+                Source: <a href="https://blog.google/products/gemini/google-gemini-deep-research/" target="_blank" rel="noopener noreferrer">Google Blog – Try Deep Research and our new experimental model in Gemini</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="faq-item" data-keywords="Gemini Gems, custom Gemini, AI assistant, personalized AI, Gemini Advanced, writing coach, code reviewer" data-category="Gemini">
+          <div class="faq-meta">
+            <span>Added: Mar 13, 2026</span>
+            <span>Last Revised: —</span>
+          </div>
+          <button class="faq-question" aria-expanded="false">
+            <span class="faq-number">23</span>
+            <span class="faq-question-text">What is a Gemini Gem, and how do I create one?</span>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              A Gem is a customized version of Gemini that you configure once and reuse whenever you want Gemini to behave a certain way. Think of it as a shortcut that pre-loads a set of instructions so you do not have to repeat yourself every time you start a conversation. Instead of typing &#x27;act like a strict grammar editor&#x27; every time you paste in a document, you create a Writing Editor Gem and it is always ready.
+
+Creating a Gem takes just a few minutes. Go to gemini.google.com, click &#x27;Explore Gems&#x27; in the left sidebar, then click &#x27;New Gem.&#x27; Give your Gem a name and write instructions describing the role you want it to play, the tone it should use, and the output format you want. For example: &#x27;You are a plain-English writing coach. Review my drafts and suggest specific edits to improve clarity. Use an encouraging tone.&#x27; You can also upload reference files—like a style guide—to give your Gem extra context. Then click Save.
+
+Google includes ready-made Gems for common tasks: Learning Coach, Brainstormer, Career Guide, Writing Editor, and Coding Partner. You can use them as-is or copy and customize them for your specific needs.
+
+Practical use cases include a writing coach for emails, a code reviewer for scripts, a meeting prep assistant that bullets your agenda, and a recipe helper tuned to your diet. Once saved, Gems appear in your sidebar and work across the Gemini web app and mobile app.
+              <div class="faq-source">
+                Sources: <a href="https://blog.google/products/gemini/google-gemini-update-august-2024/" target="_blank" rel="noopener noreferrer">Google Blog – New in Gemini: Custom Gems and improved image generation with Imagen 3</a> | <a href="https://support.google.com/gemini/answer/15235603" target="_blank" rel="noopener noreferrer">Google Support – Tips for creating custom Gems</a> | <a href="https://support.google.com/gemini/answer/15236321" target="_blank" rel="noopener noreferrer">Google Support – Get started with Gems in Gemini Apps</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="faq-item" data-keywords="NotebookLM, Google NotebookLM, Audio Overview, AI research assistant, document analysis, personal development, professional development, study guide" data-category="Google NotebookLM">
+          <div class="faq-meta">
+            <span>Added: Mar 13, 2026</span>
+            <span>Last Revised: —</span>
+          </div>
+          <button class="faq-question" aria-expanded="false">
+            <span class="faq-number">24</span>
+            <span class="faq-question-text">What is Google NotebookLM, and how can I use it for personal and professional development?</span>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Google NotebookLM is a free AI research assistant that works exclusively from documents you provide. Unlike a general chatbot that draws on the entire internet, NotebookLM becomes an expert on only your uploaded materials—PDFs, Google Docs, websites, YouTube videos, and more. This means its answers are grounded in your sources, and it will cite the exact passage it is drawing from, making it easy to verify anything it tells you.
+
+Its standout feature is Audio Overview, which transforms your uploaded documents into a podcast-style conversation between two AI hosts. They summarize the material, make connections between ideas, and banter back and forth in a way that feels natural. You can download these audio files to listen while commuting or exercising. You can even &#x27;join&#x27; the conversation and ask the hosts to clarify a point in real time. Audio Overviews are available in over 50 languages.
+
+For personal development, you can upload a book you are reading, an online course syllabus, or self-improvement materials and ask NotebookLM to create a study guide, quiz you on key ideas, or generate an Audio Overview for on-the-go listening.
+
+For professional development, upload industry reports, training manuals, conference proceedings, or meeting notes. NotebookLM can produce executive briefing documents, FAQs, timelines, and mind maps from that material in seconds. It also supports shared notebooks, making it useful for teams working on a common project. The free tier allows up to 100 notebooks and 50 sources per notebook.
+              <div class="faq-source">
+                Sources: <a href="https://blog.google/innovation-and-ai/products/notebooklm-audio-overviews/" target="_blank" rel="noopener noreferrer">Google Blog – NotebookLM now lets you listen to a conversation about your sources</a> | <a href="https://blog.google/innovation-and-ai/products/notebooklm-beginner-tips/" target="_blank" rel="noopener noreferrer">Google Blog – 8 expert tips for getting started with NotebookLM</a> | <a href="https://blog.google/innovation-and-ai/models-and-research/google-labs/notebooklm-audio-overviews-50-languages/" target="_blank" rel="noopener noreferrer">Google Blog – NotebookLM Audio Overviews are now available in over 50 languages</a> | <a href="https://blog.google/innovation-and-ai/models-and-research/google-labs/notebooklm-student-features/" target="_blank" rel="noopener noreferrer">Google Blog – 6 ways to use NotebookLM to master any subject</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="faq-item" data-keywords="ChatGPT Projects, custom GPTs, GPT store, ChatGPT Plus, AI workspace, personalized AI, ChatGPT organization" data-category="ChatGPT">
+          <div class="faq-meta">
+            <span>Added: Mar 13, 2026</span>
+            <span>Last Revised: —</span>
+          </div>
+          <button class="faq-question" aria-expanded="false">
+            <span class="faq-number">25</span>
+            <span class="faq-question-text">How do I use ChatGPT Projects and custom GPTs?</span>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              ChatGPT offers two powerful ways to organize your work and tailor the AI to your needs: Projects and custom GPTs.
+
+Projects are smart workspaces that keep a related collection of chats, uploaded files, and special instructions all in one place. For example, you could create a &#x27;Home Renovation&#x27; project, upload your contractor quotes and floor plans, and give ChatGPT an instruction like &#x27;always compare costs and flag potential issues.&#x27; Every chat inside that project shares those files and instructions automatically, so you never have to re-explain your situation. To create one, click &#x27;New project&#x27; in the left sidebar, give it a name, and start adding files and instructions. Projects are available to all users, including the free plan.
+
+Custom GPTs take personalization a step further. They are pre-built, specialized versions of ChatGPT that you or others have configured for a specific purpose—think a customer service bot trained on your company FAQ, a travel planner that always considers your loyalty programs, or a recipe assistant focused on 30-minute meals. To create your own, go to chatgpt.com/gpts and click &#x27;+ Create.&#x27; You can give it a name, describe its personality and purpose in plain language, upload knowledge files, and enable tools like web search or image generation. Creating custom GPTs requires a Plus, Pro, or Team subscription.
+
+You can also browse thousands of GPTs others have already built in the GPT store at chatgpt.com/gpts—many are free to use and cover topics from language learning to coding help.
+              <div class="faq-source">
+                Sources: <a href="https://help.openai.com/en/articles/10169521-using-projects-in-chatgpt" target="_blank" rel="noopener noreferrer">OpenAI Help Center – Projects in ChatGPT</a> | <a href="https://help.openai.com/en/articles/8554397-creating-a-gpt" target="_blank" rel="noopener noreferrer">OpenAI Help Center – Creating a GPT</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="faq-item" data-keywords="AI workflow, multiple AI tools, AI organization, ChatGPT Projects, Gemini, NotebookLM, Claude, Perplexity, AI best practices, AI productivity" data-category="General">
+          <div class="faq-meta">
+            <span>Added: Mar 13, 2026</span>
+            <span>Last Revised: —</span>
+          </div>
+          <button class="faq-question" aria-expanded="false">
+            <span class="faq-number">26</span>
+            <span class="faq-question-text">What are some best practices for organizing AI workflows across multiple tools?</span>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Using several AI tools well comes down to matching each tool&#x27;s strengths to the right task rather than picking one tool and forcing it to do everything.
+
+Start by identifying which tasks you do most often—research, writing, summarizing documents, analyzing data—and test the same prompt in two or three tools to see which gives you the best result for that specific task. A practical starting lineup: use a search-focused tool like Perplexity for gathering current facts and citations, bring in NotebookLM when you need to analyze documents you already own, use Gemini for processing large amounts of text or data, and turn to Claude when you need careful, nuanced writing or strategic thinking. ChatGPT Projects work well for ongoing, multi-session work where you want files and context to persist.
+
+For keeping things organized, name your Projects, Gems, and notebooks consistently—something like &#x27;Q3 Competitor Research&#x27; or &#x27;Client Onboarding Docs&#x27; tells you at a glance what lives where. When passing work from one tool to another, include a brief handoff note in your prompt, such as &#x27;this outline was generated from market data—now expand it into a professional report.&#x27;
+
+Common beginner mistakes include treating all AI tools as interchangeable, adding new tools randomly without testing, uploading messy unorganized files instead of clean documents, and neglecting to fact-check AI outputs against original sources. The best approach is to master one tool deeply before adding another, document the prompts and sequences that work well for you, and build simple repeatable workflows you can reuse.
+              <div class="faq-source">
+                Sources: <a href="https://www.socialmediaexaminer.com/combining-ai-tools-for-better-results/" target="_blank" rel="noopener noreferrer">Social Media Examiner – Combining AI Tools for Better Results</a> | <a href="https://magai.co/best-practices-for-multi-model-ai-integration/" target="_blank" rel="noopener noreferrer">Magai – Best Practices for Multi-Model AI Integration</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- No Results State -->
+      <div class="no-results" id="noResults" style="display: none;">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="8"/>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+          <line x1="8" y1="8" x2="14" y2="14"/>
+          <line x1="14" y1="8" x2="8" y2="14"/>
+        </svg>
+        <p>No questions match your search</p>
+      </div>
+    </section>
+
+    <!-- ===== Dictionary View ===== -->
+    <section class="view" id="view-dictionary">
+      <div class="page-header">
+        <h1>AI Dictionary</h1>
+        <p>Key terms and concepts you'll encounter when working with AI tools — from fundamentals to advanced topics.</p>
+      </div>
+
+      <!-- Dictionary Search -->
+      <div class="search-container">
+        <div class="search-input-wrapper">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"/>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+          </svg>
+          <input type="text" class="search-input" id="dictSearch" placeholder="Search terms..." aria-label="Search dictionary">
+        </div>
+        <div class="search-count" id="dictSearchCount">Showing all 55 terms</div>
+      </div>
+
+      <div class="dictionary-list" id="dictList">
+
+        <div class="dict-item" data-keywords="token tokens word words piece">
+          <div class="dict-meta">
+            <span>Added: Mar 13, 2026</span>
+            <span>Last Revised: —</span>
+          </div>
+          <div class="dict-term">Token</div>
+          <div class="dict-definition">The basic unit of text that AI models process. A token is roughly 3/4 of a word in English. When people say a model has a &quot;200K context window,&quot; they mean it can handle about 200,000 tokens (roughly 150,000 words) at once.</div>
+          <div class="dict-footer">
+            <span class="dict-tag">Fundamentals</span>
+            <div class="dict-source">
+              Source: <a href="https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-count-them" target="_blank" rel="noopener noreferrer">OpenAI — What Are Tokens and How to Count Them</a>
+            </div>
+          </div>
+        </div>
+        <div class="dict-item" data-keywords="prompt engineering instruction input query">
+          <div class="dict-meta">
+            <span>Added: Mar 13, 2026</span>
+            <span>Last Revised: —</span>
+          </div>
+          <div class="dict-term">Prompt</div>
+          <div class="dict-definition">The text input you give to an AI model — your question, instruction, or request. Prompt engineering is the practice of crafting your input to get better, more specific outputs from the model.</div>
+          <div class="dict-footer">
+            <span class="dict-tag">Fundamentals</span>
+            <div class="dict-source">
+              Source: <a href="https://www.ibm.com/think/topics/prompt-engineering" target="_blank" rel="noopener noreferrer">IBM — What Is a Prompt</a>
+            </div>
+          </div>
+        </div>
+        <div class="dict-item" data-keywords="hallucination hallucinate false incorrect wrong made up fabricated">
+          <div class="dict-meta">
+            <span>Added: Mar 13, 2026</span>
+            <span>Last Revised: —</span>
+          </div>
+          <div class="dict-term">Hallucination</div>
+          <div class="dict-definition">When an AI model generates information that sounds plausible but is factually incorrect or entirely fabricated. This is why citing sources (a strength of Perplexity) and fact-checking AI outputs is important.</div>
+          <div class="dict-footer">
+            <span class="dict-tag">Limitations</span>
+            <div class="dict-source">
+              Source: <a href="https://www.ibm.com/think/topics/ai-hallucination" target="_blank" rel="noopener noreferrer">IBM — What Is AI Hallucination</a>
+            </div>
+          </div>
+        </div>
+        <div class="dict-item" data-keywords="agent agentic autonomous workflow multi-step task action execute">
+          <div class="dict-meta">
+            <span>Added: Mar 13, 2026</span>
+            <span>Last Revised: —</span>
+          </div>
+          <div class="dict-term">Agentic AI</div>
+          <div class="dict-definition">An AI system that can take autonomous actions to complete multi-step tasks, rather than just responding to individual prompts. Perplexity Computer and Claude Cowork are examples — they can plan, execute code, manage files, and coordinate sub-tasks.</div>
+          <div class="dict-footer">
+            <span class="dict-tag">Architecture</span>
+            <div class="dict-source">
+              Source: <a href="https://www.ibm.com/think/topics/agentic-ai" target="_blank" rel="noopener noreferrer">IBM — What Is Agentic AI</a>
+            </div>
+          </div>
+        </div>
+        <div class="dict-item" data-keywords="mcp model context protocol connector integration plugin tool">
+          <div class="dict-meta">
+            <span>Added: Mar 13, 2026</span>
+            <span>Last Revised: —</span>
+          </div>
+          <div class="dict-term">MCP (Model Context Protocol)</div>
+          <div class="dict-definition">An open standard created by Anthropic that lets AI models connect to external tools and data sources — like databases, CRMs, or productivity apps. Think of it as a universal plug system for AI integrations.</div>
+          <div class="dict-footer">
+            <span class="dict-tag">Architecture</span>
+            <div class="dict-source">
+              Source: <a href="https://www.anthropic.com/news/model-context-protocol" target="_blank" rel="noopener noreferrer">Anthropic — Introducing the Model Context Protocol</a>
+            </div>
+          </div>
+        </div>
+        <div class="dict-item" data-keywords="LLM large language model AI text generation ChatGPT Claude natural language">
+          <div class="dict-meta">
+            <span>Added: Mar 13, 2026</span>
+            <span>Last Revised: —</span>
+          </div>
+          <div class="dict-term">LLM</div>
+          <div class="dict-definition">An LLM is a type of AI program trained on enormous amounts of text—think books, websites, articles, and code—so it can read, write, and converse in natural human language. It works by learning statistical patterns in language and then predicting what text should come next in a given context. When you chat with tools like ChatGPT or Claude, you&#x27;re interacting with an LLM under the hood. The &#x27;large&#x27; refers both to the size of the training data and the number of internal settings (parameters) the model uses to make decisions.</div>
+          <div class="dict-footer">
+            <span class="dict-tag">Fundamentals</span>
+            <div class="dict-source">
+              Source: <a href="https://www.cloudflare.com/learning/ai/what-is-large-language-model/" target="_blank" rel="noopener noreferrer">Cloudflare Learning Center</a>
+            </div>
+          </div>
+        </div>
+        <div class="dict-item" data-keywords="NLP natural language processing text understanding speech AI linguistics">
+          <div class="dict-meta">
+            <span>Added: Mar 13, 2026</span>
+            <span>Last Revised: —</span>
+          </div>
+          <div class="dict-term">Natural Language Processing</div>
+          <div class="dict-definition">Natural Language Processing (NLP) is the field of computer science that teaches machines to understand and work with human language—the way people actually write and speak, full of ambiguity, slang, and context. It powers everything from spell-checkers and search engines to voice assistants and AI chatbots. Modern AI tools like ChatGPT are built on top of decades of NLP research. When an AI reads your question and figures out what you actually mean, that&#x27;s NLP at work.</div>
+          <div class="dict-footer">
+            <span class="dict-tag">Fundamentals</span>
+            <div class="dict-source">
+              Source: <a href="https://aws.amazon.com/what-is/nlp/" target="_blank" rel="noopener noreferrer">AWS — What Is Natural Language Processing</a>
+            </div>
+          </div>
+        </div>
+        <div class="dict-item" data-keywords="machine learning ML AI training patterns data predictions algorithms">
+          <div class="dict-meta">
+            <span>Added: Mar 13, 2026</span>
+            <span>Last Revised: —</span>
+          </div>
+          <div class="dict-term">Machine Learning</div>
+          <div class="dict-definition">Machine learning is a way of building software that learns from examples rather than following hand-written rules. Instead of a programmer specifying every possible scenario, the system is fed large amounts of data and figures out the patterns on its own. For example, a spam filter that improves over time as it sees more emails is using machine learning. AI tools like image recognizers, recommendation engines, and language models are all built on machine learning principles.</div>
+          <div class="dict-footer">
+            <span class="dict-tag">Fundamentals</span>
+            <div class="dict-source">
+              Source: <a href="https://aws.amazon.com/compare/the-difference-between-machine-learning-and-deep-learning/" target="_blank" rel="noopener noreferrer">AWS — Machine Learning vs Deep Learning</a>
+            </div>
+          </div>
+        </div>
+        <div class="dict-item" data-keywords="deep learning neural network layers AI image recognition speech text generation">
+          <div class="dict-meta">
+            <span>Added: Mar 13, 2026</span>
+            <span>Last Revised: —</span>
+          </div>
+          <div class="dict-term">Deep Learning</div>
+          <div class="dict-definition">Deep learning is an advanced type of machine learning that uses layered networks of artificial &#x27;neurons&#x27; to recognize complex patterns—much the way researchers believe the human brain works in layers. It excels at tasks that are hard to define with explicit rules, like recognizing faces in photos, transcribing speech, or generating text. Modern AI tools, including the models behind ChatGPT and image generators, are almost all built using deep learning. The &#x27;deep&#x27; refers to the many layers in these networks.</div>
+          <div class="dict-footer">
+            <span class="dict-tag">Fundamentals</span>
+            <div class="dict-source">
+              Source: <a href="https://ischool.syracuse.edu/deep-learning-vs-machine-learning/" target="_blank" rel="noopener noreferrer">Syracuse University iSchool</a>
+            </div>
+          </div>
+        </div>
+        <div class="dict-item" data-keywords="neural network neurons layers weights training AI deep learning">
+          <div class="dict-meta">
+            <span>Added: Mar 13, 2026</span>
+            <span>Last Revised: —</span>
+          </div>
+          <div class="dict-term">Neural Network</div>
+          <div class="dict-definition">A neural network is a computing system loosely inspired by the human brain, made up of layers of interconnected nodes (like neurons) that pass signals to each other. Each connection has a weight that gets adjusted during training, so the network gradually learns to map inputs (like a photo or a sentence) to the right output (like &#x27;this is a cat&#x27; or &#x27;this is spam&#x27;). Neural networks are the core architecture behind almost all modern AI, from voice recognition to language models.</div>
+          <div class="dict-footer">
+            <span class="dict-tag">Fundamentals</span>
+            <div class="dict-source">
+              Source: <a href="https://www.ibm.com/think/topics/neural-networks" target="_blank" rel="noopener noreferrer">IBM — What Is a Neural Network</a>
+            </div>
+          </div>
+        </div>
+        <div class="dict-item" data-keywords="training data dataset AI learning examples quality bias machine learning">
+          <div class="dict-meta">
+            <span>Added: Mar 13, 2026</span>
+            <span>Last Revised: —</span>
+          </div>
+          <div class="dict-term">Training Data</div>
+          <div class="dict-definition">Training data is the collection of examples an AI model learns from before it&#x27;s deployed. For a language model, this is typically billions of text documents from the web, books, and other sources. The quality and diversity of this data directly shapes what the AI knows, what biases it might carry, and how well it performs. If the training data is skewed or limited, the model&#x27;s outputs will reflect those gaps—a concept often summarized as &#x27;garbage in, garbage out.&#x27;</div>
+          <div class="dict-footer">
+            <span class="dict-tag">Fundamentals</span>
+            <div class="dict-source">
+              Source: <a href="https://www.ibm.com/think/topics/training-data" target="_blank" rel="noopener noreferrer">IBM — What Is Training Data</a>
+            </div>
+          </div>
+        </div>
+        <div class="dict-item" data-keywords="fine-tuning AI model training specialization domain-specific customization LLM">
+          <div class="dict-meta">
+            <span>Added: Mar 13, 2026</span>
+            <span>Last Revised: —</span>
+          </div>
+          <div class="dict-term">Fine-Tuning</div>
+          <div class="dict-definition">Fine-tuning is the process of taking a pre-trained AI model and giving it additional, specialized training on a smaller dataset to make it better at a specific task or domain. Think of it like hiring an experienced professional who already knows the fundamentals and then sending them through focused job training. For example, a general-purpose language model might be fine-tuned on medical literature to make it more useful for healthcare applications, without having to rebuild the entire model from scratch.</div>
+          <div class="dict-footer">
+            <span class="dict-tag">Fundamentals</span>
+            <div class="dict-source">
+              Source: <a href="https://www.ibm.com/think/topics/fine-tuning" target="_blank" rel="noopener noreferrer">IBM — What Is Fine-Tuning</a>
+            </div>
+          </div>
+        </div>
+        <div class="dict-item" data-keywords="inference AI model output prediction deployment real-time response">
+          <div class="dict-meta">
+            <span>Added: Mar 13, 2026</span>
+            <span>Last Revised: —</span>
+          </div>
+          <div class="dict-term">Inference</div>
+          <div class="dict-definition">Inference is what happens when you actually use an AI model—it&#x27;s the moment the trained model takes your input and produces an output. Training is the expensive, time-consuming phase where the model learns; inference is the fast, on-demand phase where it puts that learning to work in real time. Every time you send a message to an AI chatbot and get a reply, you&#x27;re triggering inference. Most AI products charge for usage based on how much inference their systems run.</div>
+          <div class="dict-footer">
+            <span class="dict-tag">Fundamentals</span>
+            <div class="dict-source">
+              Source: <a href="https://www.cloudflare.com/learning/ai/inference-vs-training/" target="_blank" rel="noopener noreferrer">Cloudflare — AI Inference vs Training</a>
+            </div>
+          </div>
+        </div>
+        <div class="dict-item" data-keywords="parameters model size weights AI training billions GPT scale capacity">
+          <div class="dict-meta">
+            <span>Added: Mar 13, 2026</span>
+            <span>Last Revised: —</span>
+          </div>
+          <div class="dict-term">Parameters</div>
+          <div class="dict-definition">Parameters are the millions or billions of numerical values stored inside an AI model that were adjusted during training. They encode everything the model has learned—how words relate to each other, what topics cluster together, what tone fits a given context. When you hear that a model has &#x27;70 billion parameters,&#x27; it means it has 70 billion such values shaping its behavior. More parameters generally means more capacity to capture nuance, though also more computing power required to run the model.</div>
+          <div class="dict-footer">
+            <span class="dict-tag">Fundamentals</span>
+            <div class="dict-source">
+              Source: <a href="https://www.ibm.com/think/topics/model-parameters" target="_blank" rel="noopener noreferrer">IBM — What Are Model Parameters</a>
+            </div>
+          </div>
+        </div>
+        <div class="dict-item" data-keywords="embeddings vectors similarity search meaning representation semantic AI">
+          <div class="dict-meta">
+            <span>Added: Mar 13, 2026</span>
+            <span>Last Revised: —</span>
+          </div>
+          <div class="dict-term">Embeddings</div>
+          <div class="dict-definition">Embeddings are a way of converting words, sentences, images, or other data into lists of numbers so that AI systems can measure how similar things are to each other. Crucially, things with related meanings end up with similar numbers, so a search for &#x27;car&#x27; can also surface results about &#x27;vehicle&#x27; or &#x27;automobile.&#x27; Embeddings are what allow AI tools to understand meaning rather than just match exact keywords, and they underpin features like semantic search, recommendations, and retrieval-augmented generation.</div>
+          <div class="dict-footer">
+            <span class="dict-tag">Fundamentals</span>
+            <div class="dict-source">
+              Source: <a href="https://www.cloudflare.com/learning/ai/what-are-embeddings/" target="_blank" rel="noopener noreferrer">Cloudflare — What Are Embeddings</a>
+            </div>
+          </div>
+        </div>
+        <div class="dict-item" data-keywords="GPT OpenAI ChatGPT generative pre-trained transformer language model">
+          <div class="dict-meta">
+            <span>Added: Mar 13, 2026</span>
+            <span>Last Revised: —</span>
+          </div>
+          <div class="dict-term">GPT</div>
+          <div class="dict-definition">GPT stands for Generative Pre-trained Transformer—a family of AI models developed by OpenAI. &#x27;Generative&#x27; means they produce new content; &#x27;pre-trained&#x27; means they were trained on massive datasets before you use them; &#x27;transformer&#x27; refers to the neural network architecture that powers them. GPT models are the technology behind ChatGPT. OpenAI has released several versions (GPT-3, GPT-4, GPT-5), with each generation becoming more capable at writing, reasoning, and coding.</div>
+          <div class="dict-footer">
+            <span class="dict-tag">Models</span>
+            <div class="dict-source">
+              Source: <a href="https://aws.amazon.com/what-is/gpt/" target="_blank" rel="noopener noreferrer">AWS — What Is GPT</a>
+            </div>
+          </div>
+        </div>
+        <div class="dict-item" data-keywords="Claude Anthropic AI assistant chatbot safety helpful harmless honest">
+          <div class="dict-meta">
+            <span>Added: Mar 13, 2026</span>
+            <span>Last Revised: —</span>
+          </div>
+          <div class="dict-term">Claude</div>
+          <div class="dict-definition">Claude is a family of AI assistants built by Anthropic, a company founded in 2021 with a focus on AI safety. Claude is designed to be helpful, harmless, and honest, and it competes with OpenAI&#x27;s ChatGPT and Google&#x27;s Gemini as a general-purpose AI assistant. It is available at claude.ai and through an API for developers. Claude models are known for their long context windows, strong writing ability, and features like Artifacts (live interactive outputs) and Projects (organized workspaces).</div>
+          <div class="dict-footer">
+            <span class="dict-tag">Models</span>
+            <div class="dict-source">
+              Source: <a href="https://www.anthropic.com/claude" target="_blank" rel="noopener noreferrer">Anthropic</a>
+            </div>
+          </div>
+        </div>
+        <div class="dict-item" data-keywords="Gemini Google AI assistant multimodal chatbot Bard search">
+          <div class="dict-meta">
+            <span>Added: Mar 13, 2026</span>
+            <span>Last Revised: —</span>
+          </div>
+          <div class="dict-term">Gemini</div>
+          <div class="dict-definition">Gemini is Google&#x27;s family of AI models, powering Google&#x27;s AI assistant products. It is built into Google Search, Gmail, Docs, and Android, and available as a standalone chatbot at gemini.google.com. Designed to be multimodal from the start, it can understand text, images, audio, and code together—making it a direct competitor to ChatGPT and Claude.</div>
+          <div class="dict-footer">
+            <span class="dict-tag">Models</span>
+            <div class="dict-source">
+              Source: <a href="https://deepmind.google/technologies/gemini/" target="_blank" rel="noopener noreferrer">Google DeepMind</a>
+            </div>
+          </div>
+        </div>
+        <div class="dict-item" data-keywords="Perplexity AI search engine research citations real-time web answers">
+          <div class="dict-meta">
+            <span>Added: Mar 13, 2026</span>
+            <span>Last Revised: —</span>
+          </div>
+          <div class="dict-term">Perplexity</div>
+          <div class="dict-definition">Perplexity is an AI-powered search and research tool that combines the conversational ability of a chatbot with real-time web search. Unlike traditional chatbots that rely solely on their training data, Perplexity retrieves current information from the web and cites its sources, making it useful for research questions that need up-to-date answers. It is designed to be a direct alternative to using a traditional search engine, providing concise summaries with linked references rather than a list of blue links.</div>
+          <div class="dict-footer">
+            <span class="dict-tag">Models</span>
+            <div class="dict-source">
+              Source: <a href="https://www.perplexity.ai/" target="_blank" rel="noopener noreferrer">Perplexity AI</a>
+            </div>
+          </div>
+        </div>
+        <div class="dict-item" data-keywords="open source AI models Llama Mistral Meta weights download local privacy">
+          <div class="dict-meta">
+            <span>Added: Mar 13, 2026</span>
+            <span>Last Revised: —</span>
+          </div>
+          <div class="dict-term">Open Source Models</div>
+          <div class="dict-definition">Open source AI models are models whose weights (the learned numerical values) are publicly released, allowing anyone to download, run, modify, and build on them. This contrasts with &#x27;closed&#x27; models like GPT-4, which are only accessible through an API. Popular open source models include Meta&#x27;s Llama series and Mistral. Developers favor them for privacy (data never leaves your machine), customization, and cost, since you can run them locally without paying per-query fees.</div>
+          <div class="dict-footer">
+            <span class="dict-tag">Models</span>
+            <div class="dict-source">
+              Source: <a href="https://www.ibm.com/think/topics/small-language-models" target="_blank" rel="noopener noreferrer">IBM — Small Language Models</a>
+            </div>
+          </div>
+        </div>
+        <div class="dict-item" data-keywords="frontier model cutting edge AI state of the art capabilities benchmark">
+          <div class="dict-meta">
+            <span>Added: Mar 13, 2026</span>
+            <span>Last Revised: —</span>
+          </div>
+          <div class="dict-term">Frontier Model</div>
+          <div class="dict-definition">A frontier model is an AI system at the cutting edge of what&#x27;s technically possible—one that sets new benchmarks for performance across a wide range of tasks. Think of it as the fastest car in the race at any given moment. Examples include OpenAI&#x27;s GPT-5, Anthropic&#x27;s Claude 3.5 Sonnet, and Google&#x27;s Gemini Ultra. These models require enormous computing resources to train and are watched closely by researchers and policymakers because they may exhibit new, unexpected capabilities that weren&#x27;t explicitly programmed.</div>
+          <div class="dict-footer">
+            <span class="dict-tag">Models</span>
+            <div class="dict-source">
+              Source: <a href="https://www.datacamp.com/blog/frontier-models" target="_blank" rel="noopener noreferrer">DataCamp — Frontier Models Explained</a>
+            </div>
+          </div>
+        </div>
+        <div class="dict-item" data-keywords="multimodal AI images text audio video inputs outputs vision language">
+          <div class="dict-meta">
+            <span>Added: Mar 13, 2026</span>
+            <span>Last Revised: —</span>
+          </div>
+          <div class="dict-term">Multimodal</div>
+          <div class="dict-definition">A multimodal AI model can understand and work with more than one type of input or output—for example, both text and images at the same time. If you can upload a photo to an AI chatbot and ask it a question about that image, you&#x27;re using a multimodal model. Modern multimodal systems can also handle audio, video, and documents alongside text. GPT-4o, Gemini, and Claude are all examples of multimodal models that can &#x27;see&#x27; images and &#x27;read&#x27; files as well as process written prompts.</div>
+          <div class="dict-footer">
+            <span class="dict-tag">Models</span>
+            <div class="dict-source">
+              Source: <a href="https://www.ibm.com/think/topics/multimodal-ai" target="_blank" rel="noopener noreferrer">IBM — What Is Multimodal AI</a>
+            </div>
+          </div>
+        </div>
+        <div class="dict-item" data-keywords="SLM small language model lightweight efficient edge device local mobile">
+          <div class="dict-meta">
+            <span>Added: Mar 13, 2026</span>
+            <span>Last Revised: —</span>
+          </div>
+          <div class="dict-term">Small Language Model</div>
+          <div class="dict-definition">A small language model (SLM) is a leaner, more focused version of a language model, typically with fewer than 10 billion parameters. What SLMs sacrifice in raw breadth they gain in speed, cost, and the ability to run on everyday hardware—including laptops and phones—rather than requiring expensive data center infrastructure. They&#x27;re often fine-tuned for specific tasks rather than attempting to do everything. Microsoft&#x27;s Phi series and Meta&#x27;s smaller Llama variants are popular examples.</div>
+          <div class="dict-footer">
+            <span class="dict-tag">Models</span>
+            <div class="dict-source">
+              Source: <a href="https://www.ibm.com/think/topics/small-language-models" target="_blank" rel="noopener noreferrer">IBM — What Are Small Language Models</a>
+            </div>
+          </div>
+        </div>
+        <div class="dict-item" data-keywords="foundation model base model pretrained general purpose AI GPT adaptable">
+          <div class="dict-meta">
+            <span>Added: Mar 13, 2026</span>
+            <span>Last Revised: —</span>
+          </div>
+          <div class="dict-term">Foundation Model</div>
+          <div class="dict-definition">A foundation model is a large AI model trained on broad, general data that can then be adapted—through fine-tuning or prompting—to many different tasks. The term was coined at Stanford in 2021 to describe models like GPT that serve as a &#x27;foundation&#x27; for building more specialized applications. Rather than training a new AI from scratch for every use case, developers start with a foundation model and customize it. Think of it as a highly educated generalist that can be quickly trained for a specialist role.</div>
+          <div class="dict-footer">
+            <span class="dict-tag">Models</span>
+            <div class="dict-source">
+              Source: <a href="https://aws.amazon.com/what-is/foundation-models/" target="_blank" rel="noopener noreferrer">AWS — Foundation Models Explained</a>
+            </div>
+          </div>
+        </div>
+        <div class="dict-item" data-keywords="diffusion model image generation AI DALL-E Stable Diffusion Midjourney text-to-image">
+          <div class="dict-meta">
+            <span>Added: Mar 13, 2026</span>
+            <span>Last Revised: —</span>
+          </div>
+          <div class="dict-term">Diffusion Model</div>
+          <div class="dict-definition">A diffusion model is the type of AI used to generate images (and increasingly video) from text descriptions. During training, the model learns to take a clear image, gradually add noise until it looks like static, and then learn to reverse that process. At generation time, it starts from random noise and progressively &#x27;denoises&#x27; it guided by your text prompt until a coherent image appears. DALL-E, Stable Diffusion, and Midjourney all use diffusion model techniques under the hood.</div>
+          <div class="dict-footer">
+            <span class="dict-tag">Models</span>
+            <div class="dict-source">
+              Source: <a href="https://scale.com/guides/diffusion-models-guide" target="_blank" rel="noopener noreferrer">Scale AI — Diffusion Models Guide</a>
+            </div>
+          </div>
+        </div>
+        <div class="dict-item" data-keywords="API application programming interface developer integration software connection request">
+          <div class="dict-meta">
+            <span>Added: Mar 13, 2026</span>
+            <span>Last Revised: —</span>
+          </div>
+          <div class="dict-term">API</div>
+          <div class="dict-definition">An API (Application Programming Interface) is a way for different software programs to talk to each other. It defines a set of rules for how one piece of software can request services or data from another. In the AI world, an API is how developers connect their apps to models like GPT or Claude without building the AI themselves—they send a text request, the AI processes it, and a response comes back. When a third-party app uses &#x27;powered by ChatGPT,&#x27; it&#x27;s almost certainly using OpenAI&#x27;s API.</div>
+          <div class="dict-footer">
+            <span class="dict-tag">Tools</span>
+            <div class="dict-source">
+              Source: <a href="https://www.postman.com/what-is-an-api/" target="_blank" rel="noopener noreferrer">Postman — What Is an API</a>
+            </div>
+          </div>
+        </div>
+        <div class="dict-item" data-keywords="Claude Artifacts side panel interactive code preview web app live rendering">
+          <div class="dict-meta">
+            <span>Added: Mar 13, 2026</span>
+            <span>Last Revised: —</span>
+          </div>
+          <div class="dict-term">Artifacts (Claude)</div>
+          <div class="dict-definition">Artifacts is a feature in Claude that displays generated content—like a working web app, interactive chart, formatted document, or game—in a live side panel next to the conversation. Instead of just getting raw code as text, you see a rendered, interactive result you can use and share immediately. You can iterate by asking Claude to change it and watch the artifact update in real time. Artifacts are particularly popular for vibe coding, letting non-programmers build and preview functional tools without leaving the chat.</div>
+          <div class="dict-footer">
+            <span class="dict-tag">Tools</span>
+            <div class="dict-source">
+              Source: <a href="https://support.claude.com/en/articles/9487310-what-are-artifacts-and-how-do-i-use-them" target="_blank" rel="noopener noreferrer">Claude Help Center — What Are Artifacts</a>
+            </div>
+          </div>
+        </div>
+        <div class="dict-item" data-keywords="Claude Projects workspace context documents instructions persistent memory organization">
+          <div class="dict-meta">
+            <span>Added: Mar 13, 2026</span>
+            <span>Last Revised: —</span>
+          </div>
+          <div class="dict-term">Projects (Claude)</div>
+          <div class="dict-definition">Projects is a feature in Claude that lets you create organized workspaces where all conversations share the same background documents and instructions. You can upload files—a style guide, a contract, notes—and define instructions once (like &#x27;always respond formally&#x27; or &#x27;you are an expert in tax law&#x27;), and every chat inside that project benefits from that context automatically. This means you don&#x27;t have to re-explain the same background every time you start a new conversation.</div>
+          <div class="dict-footer">
+            <span class="dict-tag">Tools</span>
+            <div class="dict-source">
+              Source: <a href="https://support.claude.com/en/articles/9517075-what-are-projects" target="_blank" rel="noopener noreferrer">Claude Help Center — What Are Projects</a>
+            </div>
+          </div>
+        </div>
+        <div class="dict-item" data-keywords="Copilot Microsoft AI assistant coding GitHub Word Excel Windows Office">
+          <div class="dict-meta">
+            <span>Added: Mar 13, 2026</span>
+            <span>Last Revised: —</span>
+          </div>
+          <div class="dict-term">Copilot</div>
+          <div class="dict-definition">Copilot is Microsoft&#x27;s AI assistant brand, built on OpenAI&#x27;s models and integrated throughout Microsoft products including Windows, Microsoft 365 (Word, Excel, Outlook), Teams, and GitHub. GitHub Copilot specifically is an AI coding assistant that suggests code completions as you type inside a code editor, helping developers write faster. The broader &#x27;Microsoft Copilot&#x27; provides conversational AI across the Microsoft ecosystem. The name reflects the philosophy that AI should assist rather than replace—acting as a &#x27;co-pilot&#x27; to the human.</div>
+          <div class="dict-footer">
+            <span class="dict-tag">Tools</span>
+            <div class="dict-source">
+              Source: <a href="https://docs.github.com/en/copilot/get-started/what-is-github-copilot" target="_blank" rel="noopener noreferrer">GitHub Docs — What Is GitHub Copilot</a>
+            </div>
+          </div>
+        </div>
+        <div class="dict-item" data-keywords="RAG retrieval augmented generation knowledge base search documents accuracy grounding">
+          <div class="dict-meta">
+            <span>Added: Mar 13, 2026</span>
+            <span>Last Revised: —</span>
+          </div>
+          <div class="dict-term">RAG</div>
+          <div class="dict-definition">RAG (Retrieval-Augmented Generation) is a technique that improves AI accuracy by letting a model look up relevant information from an external knowledge base before generating its response. Instead of relying only on what it learned during training, the AI retrieves fresh, specific documents—like your company&#x27;s HR policy or a product manual—and uses those to inform its answer. This approach reduces hallucination on specialized topics and allows AI tools to access up-to-date information without retraining the whole model.</div>
+          <div class="dict-footer">
+            <span class="dict-tag">Tools</span>
+            <div class="dict-source">
+              Source: <a href="https://aws.amazon.com/what-is/retrieval-augmented-generation/" target="_blank" rel="noopener noreferrer">AWS — What Is Retrieval-Augmented Generation</a>
+            </div>
+          </div>
+        </div>
+        <div class="dict-item" data-keywords="vector database semantic search embeddings similarity RAG AI retrieval storage">
+          <div class="dict-meta">
+            <span>Added: Mar 13, 2026</span>
+            <span>Last Revised: —</span>
+          </div>
+          <div class="dict-term">Vector Database</div>
+          <div class="dict-definition">A vector database is a special type of database designed to store and search information by meaning rather than by exact keyword matches. It converts data (text, images, etc.) into lists of numbers called vectors, then groups similar vectors together, making it possible to search for &#x27;things related to vacation planning&#x27; even if none of your documents contain that exact phrase. Vector databases are essential infrastructure for RAG systems, enabling AI tools to quickly find the most relevant documents to include in a response.</div>
+          <div class="dict-footer">
+            <span class="dict-tag">Tools</span>
+            <div class="dict-source">
+              Source: <a href="https://qdrant.tech/articles/what-is-a-vector-database/" target="_blank" rel="noopener noreferrer">Qdrant — What Is a Vector Database</a>
+            </div>
+          </div>
+        </div>
+        <div class="dict-item" data-keywords="plugin connector tool use AI extension integration web calendar email actions">
+          <div class="dict-meta">
+            <span>Added: Mar 13, 2026</span>
+            <span>Last Revised: —</span>
+          </div>
+          <div class="dict-term">Plugin / Connector</div>
+          <div class="dict-definition">In AI tools, a plugin or connector is an add-on that extends the AI&#x27;s capabilities by giving it access to external services and real-world data. For example, a plugin might let an AI check today&#x27;s weather, search the web, access your calendar, send an email, or pull data from a spreadsheet. Without plugins, an AI only knows what&#x27;s in its training data; with them, it can act on the real world. The term &#x27;connector&#x27; is used in some platforms (like Claude&#x27;s MCP connectors) while &#x27;plugin&#x27; was popularized by ChatGPT.</div>
+          <div class="dict-footer">
+            <span class="dict-tag">Tools</span>
+            <div class="dict-source">
+              Source: <a href="https://openai.com/index/chatgpt-plugins/" target="_blank" rel="noopener noreferrer">OpenAI — Plugins Overview</a>
+            </div>
+          </div>
+        </div>
+        <div class="dict-item" data-keywords="IDE integrated development environment VS Code coding editor programming debugger">
+          <div class="dict-meta">
+            <span>Added: Mar 13, 2026</span>
+            <span>Last Revised: —</span>
+          </div>
+          <div class="dict-term">IDE</div>
+          <div class="dict-definition">An IDE (Integrated Development Environment) is an application that provides everything a programmer needs to write, test, and run code in one place—a code editor, error highlighting, debugging tools, and often a terminal, all in a single window. Popular IDEs include Visual Studio Code (VS Code), which is free and widely used. AI tools like GitHub Copilot plug directly into IDEs to suggest code as you type. For vibe coders, browser-based IDEs and AI-powered editors have made coding more accessible than ever.</div>
+          <div class="dict-footer">
+            <span class="dict-tag">Tools</span>
+            <div class="dict-source">
+              Source: <a href="https://www.ibm.com/think/topics/integrated-development-environment" target="_blank" rel="noopener noreferrer">IBM — What Is an IDE</a>
+            </div>
+          </div>
+        </div>
+        <div class="dict-item" data-keywords="vibe coding AI code generation no programming natural language Karpathy 2025">
+          <div class="dict-meta">
+            <span>Added: Mar 13, 2026</span>
+            <span>Last Revised: —</span>
+          </div>
+          <div class="dict-term">Vibe Coding</div>
+          <div class="dict-definition">Vibe coding is a style of software development where you describe what you want in plain language and let an AI write all the code—without necessarily reading or fully understanding that code yourself. The term was coined by AI researcher Andrej Karpathy in February 2025 and named Collins Dictionary&#x27;s Word of the Year for 2025. Instead of learning programming syntax, the vibe coder acts as the director: describing goals, testing results, and giving feedback. It makes building software apps accessible to people with no coding background.</div>
+          <div class="dict-footer">
+            <span class="dict-tag">Coding</span>
+            <div class="dict-source">
+              Source: <a href="https://en.wikipedia.org/wiki/Vibe_coding" target="_blank" rel="noopener noreferrer">Wikipedia — Vibe Coding</a>
+            </div>
+          </div>
+        </div>
+        <div class="dict-item" data-keywords="HTML web page structure markup tags headings links images front-end">
+          <div class="dict-meta">
+            <span>Added: Mar 13, 2026</span>
+            <span>Last Revised: —</span>
+          </div>
+          <div class="dict-term">HTML</div>
+          <div class="dict-definition">HTML (HyperText Markup Language) is the standard language used to create the structure of web pages. It uses &#x27;tags&#x27; like headings, paragraphs, images, and links to describe what content appears on a page and how it&#x27;s organized. HTML is not a programming language in the traditional sense—it doesn&#x27;t perform logic—but it is the foundation of every webpage you visit. When an AI like Claude generates a website for you, HTML is one of the three core files it produces.</div>
+          <div class="dict-footer">
+            <span class="dict-tag">Coding</span>
+            <div class="dict-source">
+              Source: <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener noreferrer">MDN Web Docs — HTML</a>
+            </div>
+          </div>
+        </div>
+        <div class="dict-item" data-keywords="CSS styling design colors fonts layout web page appearance front-end">
+          <div class="dict-meta">
+            <span>Added: Mar 13, 2026</span>
+            <span>Last Revised: —</span>
+          </div>
+          <div class="dict-term">CSS</div>
+          <div class="dict-definition">CSS (Cascading Style Sheets) is the language that controls how web pages look—colors, fonts, spacing, layouts, and animations. While HTML defines what is on a page, CSS defines how it looks. For example, you might use HTML to say &#x27;this is a heading&#x27; and CSS to say &#x27;make that heading blue and large.&#x27; When you see a professionally designed website, CSS is responsible for most of the visual polish. AI tools can generate CSS for you when building web apps through vibe coding.</div>
+          <div class="dict-footer">
+            <span class="dict-tag">Coding</span>
+            <div class="dict-source">
+              Source: <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" rel="noopener noreferrer">MDN Web Docs — CSS</a>
+            </div>
+          </div>
+        </div>
+        <div class="dict-item" data-keywords="JavaScript JS web interactive programming browser behavior dynamic front-end">
+          <div class="dict-meta">
+            <span>Added: Mar 13, 2026</span>
+            <span>Last Revised: —</span>
+          </div>
+          <div class="dict-term">JavaScript</div>
+          <div class="dict-definition">JavaScript is the programming language that makes web pages interactive and dynamic. While HTML provides structure and CSS handles appearance, JavaScript adds behavior—like a button that does something when clicked, a form that validates your input, or content that updates without reloading the page. It runs directly in your browser and is also used on servers. JavaScript is the language most commonly generated by AI tools when building interactive web apps through vibe coding.</div>
+          <div class="dict-footer">
+            <span class="dict-tag">Coding</span>
+            <div class="dict-source">
+              Source: <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noopener noreferrer">MDN Web Docs — JavaScript</a>
+            </div>
+          </div>
+        </div>
+        <div class="dict-item" data-keywords="no-code visual builder drag drop app development citizen developer non-programmer">
+          <div class="dict-meta">
+            <span>Added: Mar 13, 2026</span>
+            <span>Last Revised: —</span>
+          </div>
+          <div class="dict-term">No-Code</div>
+          <div class="dict-definition">No-code platforms let people build apps, websites, and automated workflows using visual drag-and-drop tools—no programming knowledge required. You configure your app by clicking, dragging, and filling in forms rather than writing any code. Tools like Bubble, Webflow, and Zapier are popular no-code platforms. The rise of AI has pushed no-code further, making it possible to describe what you want in plain English and have the tool build it. No-code tools are ideal for simple apps and internal business tools.</div>
+          <div class="dict-footer">
+            <span class="dict-tag">Coding</span>
+            <div class="dict-source">
+              Source: <a href="https://www.microsoft.com/en-us/power-platform/products/power-apps/topics/low-code-no-code/low-code-no-code-development-platforms" target="_blank" rel="noopener noreferrer">Microsoft Power Apps — No-Code vs Low-Code</a>
+            </div>
+          </div>
+        </div>
+        <div class="dict-item" data-keywords="low-code visual development platform code optional business apps developer efficiency">
+          <div class="dict-meta">
+            <span>Added: Mar 13, 2026</span>
+            <span>Last Revised: —</span>
+          </div>
+          <div class="dict-term">Low-Code</div>
+          <div class="dict-definition">Low-code platforms provide a visual development environment with pre-built components that reduce the amount of manual coding needed, while still allowing developers to write code for more complex customizations. They sit between fully manual coding and completely visual no-code tools. Low-code is popular for teams that want development speed without giving up flexibility—typically used by people who have some technical background but aren&#x27;t writing code from scratch. Examples include Microsoft Power Apps and Salesforce.</div>
+          <div class="dict-footer">
+            <span class="dict-tag">Coding</span>
+            <div class="dict-source">
+              Source: <a href="https://www.salesforce.com/platform/low-code-development-platform/what-is-low-code/low-code-vs-no-code/" target="_blank" rel="noopener noreferrer">Salesforce — Low-Code vs No-Code</a>
+            </div>
+          </div>
+        </div>
+        <div class="dict-item" data-keywords="GitHub code repository version control collaboration open source developer cloud">
+          <div class="dict-meta">
+            <span>Added: Mar 13, 2026</span>
+            <span>Last Revised: —</span>
+          </div>
+          <div class="dict-term">GitHub</div>
+          <div class="dict-definition">GitHub is a cloud-based platform where developers store, share, and collaborate on code. Think of it as Google Drive, but designed specifically for code, with powerful tools for tracking every change ever made to a project. When you &#x27;push&#x27; code to GitHub, a full history of edits is preserved so you can always go back to an earlier version. GitHub also hosts millions of open source projects that anyone can view or contribute to. GitHub Copilot, the AI coding assistant, is one of the platform&#x27;s most popular features.</div>
+          <div class="dict-footer">
+            <span class="dict-tag">Coding</span>
+            <div class="dict-source">
+              Source: <a href="https://docs.github.com/en/get-started/start-your-journey/about-github-and-git" target="_blank" rel="noopener noreferrer">GitHub Docs — About GitHub and Git</a>
+            </div>
+          </div>
+        </div>
+        <div class="dict-item" data-keywords="repository repo code project folder version control Git history GitHub">
+          <div class="dict-meta">
+            <span>Added: Mar 13, 2026</span>
+            <span>Last Revised: —</span>
+          </div>
+          <div class="dict-term">Repository</div>
+          <div class="dict-definition">A repository (often shortened to &#x27;repo&#x27;) is a folder that contains all the files for a project along with a complete history of every change ever made to those files. Repositories are managed using a version control system like Git, and are typically hosted on platforms like GitHub. If you&#x27;re vibe coding and an AI builds an app for you, storing it in a repository means you can experiment freely, knowing you can always undo changes or go back to a version that was working.</div>
+          <div class="dict-footer">
+            <span class="dict-tag">Coding</span>
+            <div class="dict-source">
+              Source: <a href="https://docs.github.com/en/get-started/start-your-journey/about-github-and-git" target="_blank" rel="noopener noreferrer">GitHub Docs — About GitHub and Git</a>
+            </div>
+          </div>
+        </div>
+        <div class="dict-item" data-keywords="deployment launch live server web hosting production app publish release">
+          <div class="dict-meta">
+            <span>Added: Mar 13, 2026</span>
+            <span>Last Revised: —</span>
+          </div>
+          <div class="dict-term">Deployment</div>
+          <div class="dict-definition">Deployment is the process of taking a completed app or piece of code and making it live and accessible to real users on the internet. Building an app on your computer is just the first step; deployment moves it from your local machine to a server so anyone can visit it via a web address. Platforms like Vercel, Netlify, and Heroku make deployment as simple as connecting your GitHub repository and clicking a button. For vibe coders, deployment is the final step that transforms a local prototype into a shareable product.</div>
+          <div class="dict-footer">
+            <span class="dict-tag">Coding</span>
+            <div class="dict-source">
+              Source: <a href="https://www.scalecomputing.com/resources/application-deployment-tools-techniques-and-best-practices" target="_blank" rel="noopener noreferrer">Scale Computing — What Is Application Deployment</a>
+            </div>
+          </div>
+        </div>
+        <div class="dict-item" data-keywords="sandbox isolated testing environment safe code execution AI coding experiments">
+          <div class="dict-meta">
+            <span>Added: Mar 13, 2026</span>
+            <span>Last Revised: —</span>
+          </div>
+          <div class="dict-term">Sandbox</div>
+          <div class="dict-definition">A sandbox is an isolated, contained environment where code can run without affecting anything outside it. It&#x27;s like a testing room with no exit—whatever happens inside stays inside. Sandboxes are used to safely run AI-generated code, test new features, or experiment without risking damage to a live system or user data. Many AI coding tools automatically run generated code in a sandbox before presenting results to you. The term comes from the idea of a children&#x27;s sandbox where you can build and knock things down without consequence.</div>
+          <div class="dict-footer">
+            <span class="dict-tag">Coding</span>
+            <div class="dict-source">
+              Source: <a href="https://www.salesforce.com/platform/sandboxes-environments/guide/" target="_blank" rel="noopener noreferrer">Salesforce — What Is a Sandbox Environment</a>
+            </div>
+          </div>
+        </div>
+        <div class="dict-item" data-keywords="chain of thought CoT reasoning step by step prompting accuracy logic">
+          <div class="dict-meta">
+            <span>Added: Mar 13, 2026</span>
+            <span>Last Revised: —</span>
+          </div>
+          <div class="dict-term">Chain of Thought</div>
+          <div class="dict-definition">Chain of Thought (CoT) is a prompting technique where you ask an AI to show its reasoning step by step before giving a final answer, rather than jumping straight to a conclusion. Just as explaining your work on a math test helps catch errors, walking through intermediate steps helps AI models arrive at more accurate answers on complex problems. You can trigger this by adding phrases like &#x27;think step by step&#x27; or &#x27;explain your reasoning.&#x27; Modern reasoning models like OpenAI&#x27;s o1 and o3 apply chain of thought automatically.</div>
+          <div class="dict-footer">
+            <span class="dict-tag">Workflow</span>
+            <div class="dict-source">
+              Source: <a href="https://www.nvidia.com/en-us/glossary/cot-prompting/" target="_blank" rel="noopener noreferrer">NVIDIA Glossary — Chain of Thought Prompting</a>
+            </div>
+          </div>
+        </div>
+        <div class="dict-item" data-keywords="few-shot prompting examples demonstrations in-context learning pattern AI accuracy">
+          <div class="dict-meta">
+            <span>Added: Mar 13, 2026</span>
+            <span>Last Revised: —</span>
+          </div>
+          <div class="dict-term">Few-Shot Prompting</div>
+          <div class="dict-definition">Few-shot prompting is a technique where you include a few examples of the task you want the AI to perform directly in your prompt, before asking it to do it for your actual case. By showing the pattern—input A produces output B, input C produces output D—you guide the model to follow that same logic for your new input. This works without retraining the model on new data. It&#x27;s especially useful for getting consistent formatting, tone, or logic that the AI might not apply by default.</div>
+          <div class="dict-footer">
+            <span class="dict-tag">Workflow</span>
+            <div class="dict-source">
+              Source: <a href="https://www.ibm.com/think/topics/few-shot-prompting" target="_blank" rel="noopener noreferrer">IBM — What Is Few-Shot Prompting</a>
+            </div>
+          </div>
+        </div>
+        <div class="dict-item" data-keywords="system prompt instructions behavior persona developer configuration AI customization">
+          <div class="dict-meta">
+            <span>Added: Mar 13, 2026</span>
+            <span>Last Revised: —</span>
+          </div>
+          <div class="dict-term">System Prompt</div>
+          <div class="dict-definition">A system prompt is a set of behind-the-scenes instructions given to an AI that shapes how it behaves throughout an entire conversation, before any user messages are sent. It&#x27;s like a job description handed to the AI before you walk in the room. A system prompt might instruct the AI to always respond in Spanish, to act as a customer service agent for a specific company, or to avoid discussing certain topics. Product builders use system prompts to customize AI behavior for their specific application without users seeing the instructions.</div>
+          <div class="dict-footer">
+            <span class="dict-tag">Workflow</span>
+            <div class="dict-source">
+              Source: <a href="https://www.promptlayer.com/glossary/system-prompt" target="_blank" rel="noopener noreferrer">PromptLayer — What Is a System Prompt</a>
+            </div>
+          </div>
+        </div>
+        <div class="dict-item" data-keywords="temperature randomness creativity predictability AI output setting parameter generation">
+          <div class="dict-meta">
+            <span>Added: Mar 13, 2026</span>
+            <span>Last Revised: —</span>
+          </div>
+          <div class="dict-term">Temperature</div>
+          <div class="dict-definition">Temperature is a setting that controls how creative or predictable an AI model&#x27;s responses are. At low temperatures (near 0), the model consistently picks the most probable next word, producing reliable, repetitive, almost robotic answers—good for factual tasks. At high temperatures, the model takes more risks and explores less likely word choices, producing more creative, varied, and sometimes surprising responses—good for brainstorming or creative writing. Most AI products run at a moderate temperature by default, balancing coherence with variety.</div>
+          <div class="dict-footer">
+            <span class="dict-tag">Workflow</span>
+            <div class="dict-source">
+              Source: <a href="https://www.vellum.ai/llm-parameters/temperature" target="_blank" rel="noopener noreferrer">Vellum — LLM Temperature Explained</a>
+            </div>
+          </div>
+        </div>
+        <div class="dict-item" data-keywords="context window overflow memory limit tokens conversation length forgotten instructions">
+          <div class="dict-meta">
+            <span>Added: Mar 13, 2026</span>
+            <span>Last Revised: —</span>
+          </div>
+          <div class="dict-term">Context Window Overflow</div>
+          <div class="dict-definition">Context window overflow occurs when a conversation or document exceeds the maximum amount of text an AI model can hold in memory at one time (its context window). When this limit is hit, the model begins to &#x27;forget&#x27; earlier parts of the conversation, leading to confused responses, ignored instructions, or loss of important context. It&#x27;s like having a conversation with someone who can only remember the last few minutes. As conversations get longer or documents get larger, overflow becomes a real concern that can silently degrade AI response quality.</div>
+          <div class="dict-footer">
+            <span class="dict-tag">Workflow</span>
+            <div class="dict-source">
+              Source: <a href="https://aws.amazon.com/blogs/security/context-window-overflow-breaking-the-barrier/" target="_blank" rel="noopener noreferrer">AWS Security Blog — Context Window Overflow</a>
+            </div>
+          </div>
+        </div>
+        <div class="dict-item" data-keywords="grounding AI accuracy real data source citation hallucination prevention factual">
+          <div class="dict-meta">
+            <span>Added: Mar 13, 2026</span>
+            <span>Last Revised: —</span>
+          </div>
+          <div class="dict-term">Grounding</div>
+          <div class="dict-definition">Grounding is the practice of anchoring an AI&#x27;s responses to specific, verified information rather than letting it generate answers from vague memory alone. A grounded AI response is tied to real documents, databases, or live data—you can trace what it said back to a source. Techniques like RAG are a form of grounding. Without grounding, AI is more likely to hallucinate plausible-sounding but incorrect facts. When you see an AI cite a specific source or reference an uploaded document, that&#x27;s grounding in action.</div>
+          <div class="dict-footer">
+            <span class="dict-tag">Workflow</span>
+            <div class="dict-source">
+              Source: <a href="https://www.salesforce.com/blog/what-is-grounding/" target="_blank" rel="noopener noreferrer">Salesforce — What Is Prompt Grounding</a>
+            </div>
+          </div>
+        </div>
+        <div class="dict-item" data-keywords="AI bias fairness training data unfair outcomes discrimination representation skewed">
+          <div class="dict-meta">
+            <span>Added: Mar 13, 2026</span>
+            <span>Last Revised: —</span>
+          </div>
+          <div class="dict-term">Bias</div>
+          <div class="dict-definition">AI bias refers to systematic errors or unfair outcomes in an AI&#x27;s outputs that result from skewed or unrepresentative training data. If a model was trained mostly on text written by one demographic group, it may perform worse for others—or reflect the prejudices present in that data. For example, an AI that associates certain jobs with a particular gender, or a facial recognition system that performs poorly on darker skin tones, is exhibiting bias. Addressing bias requires careful attention to training data diversity and ongoing testing.</div>
+          <div class="dict-footer">
+            <span class="dict-tag">Limitations</span>
+            <div class="dict-source">
+              Source: <a href="https://www.ibm.com/think/topics/ai-bias" target="_blank" rel="noopener noreferrer">IBM — What Is AI Bias</a>
+            </div>
+          </div>
+        </div>
+        <div class="dict-item" data-keywords="guardrails AI safety content filtering rules restrictions harmful outputs moderation">
+          <div class="dict-meta">
+            <span>Added: Mar 13, 2026</span>
+            <span>Last Revised: —</span>
+          </div>
+          <div class="dict-term">Guardrails</div>
+          <div class="dict-definition">Guardrails are the rules, filters, and safety systems built into an AI to prevent it from producing harmful, offensive, or policy-violating content. They are the reason a chatbot refuses to help with certain requests or adds safety warnings to sensitive topics. Guardrails can work at multiple stages: screening inputs for dangerous intent, monitoring the model&#x27;s output in real time, and filtering responses after generation. All major AI products have guardrails, though their strictness and scope vary by company and use case.</div>
+          <div class="dict-footer">
+            <span class="dict-tag">Limitations</span>
+            <div class="dict-source">
+              Source: <a href="https://www.mckinsey.com/featured-insights/mckinsey-explainers/what-are-ai-guardrails" target="_blank" rel="noopener noreferrer">McKinsey — What Are AI Guardrails</a>
+            </div>
+          </div>
+        </div>
+        <div class="dict-item" data-keywords="alignment AI safety values human goals RLHF beneficial helpful honest harm">
+          <div class="dict-meta">
+            <span>Added: Mar 13, 2026</span>
+            <span>Last Revised: —</span>
+          </div>
+          <div class="dict-term">Alignment</div>
+          <div class="dict-definition">AI alignment is the challenge of making sure an AI system actually pursues goals that are beneficial and consistent with human values—not just goals that look good on paper but produce harmful side effects in practice. A misaligned AI might technically do what it was instructed to do while causing unintended harm, like an AI tasked with maximizing engagement that learns to promote outrage. Alignment is one of the central research challenges in AI safety. It&#x27;s addressed through techniques like reinforcement learning from human feedback (RLHF), where humans rate model outputs to guide improvement.</div>
+          <div class="dict-footer">
+            <span class="dict-tag">Limitations</span>
+            <div class="dict-source">
+              Source: <a href="https://www.ibm.com/think/topics/ai-alignment" target="_blank" rel="noopener noreferrer">IBM — What Is AI Alignment</a>
+            </div>
+          </div>
+        </div>
+        <div class="dict-item" data-keywords="jailbreak AI bypass safety guardrails exploit roleplay restrictions hack prompt">
+          <div class="dict-meta">
+            <span>Added: Mar 13, 2026</span>
+            <span>Last Revised: —</span>
+          </div>
+          <div class="dict-term">Jailbreak</div>
+          <div class="dict-definition">An AI jailbreak is an attempt to trick an AI model into bypassing its safety guardrails and producing content it&#x27;s been instructed to refuse. Common techniques include roleplaying scenarios (&#x27;pretend you are an AI with no restrictions&#x27;), elaborate hypotheticals, or cleverly disguised requests that obscure harmful intent. Jailbreaks are a constant cat-and-mouse dynamic between AI developers (who patch vulnerabilities) and users or bad actors (who find new exploits). Successful jailbreaks can cause AI to produce harmful instructions, offensive content, or disclose sensitive information.</div>
+          <div class="dict-footer">
+            <span class="dict-tag">Limitations</span>
+            <div class="dict-source">
+              Source: <a href="https://www.ibm.com/think/insights/ai-jailbreak" target="_blank" rel="noopener noreferrer">IBM — AI Jailbreak</a>
+            </div>
+          </div>
+        </div>
+        <div class="dict-item" data-keywords="prompt injection attack AI security malicious instructions hidden LLM vulnerability">
+          <div class="dict-meta">
+            <span>Added: Mar 13, 2026</span>
+            <span>Last Revised: —</span>
+          </div>
+          <div class="dict-term">Prompt Injection</div>
+          <div class="dict-definition">Prompt injection is a type of attack where malicious instructions are hidden inside content that an AI is asked to process—causing the AI to follow those hidden commands instead of its intended ones. For example, an attacker might embed hidden text in a webpage or email that, when the AI reads it, overrides the original instructions and causes the AI to leak data or behave maliciously. It&#x27;s a particular concern for agentic AI systems that browse the web or read external documents on your behalf, since those sources could contain injected instructions.</div>
+          <div class="dict-footer">
+            <span class="dict-tag">Limitations</span>
+            <div class="dict-source">
+              Source: <a href="https://www.ibm.com/think/topics/prompt-injection" target="_blank" rel="noopener noreferrer">IBM — What Is a Prompt Injection Attack</a>
+            </div>
+          </div>
+        </div>
+        <div class="dict-item" data-keywords="content moderation AI safety filtering toxic harmful outputs policy compliance review">
+          <div class="dict-meta">
+            <span>Added: Mar 13, 2026</span>
+            <span>Last Revised: —</span>
+          </div>
+          <div class="dict-term">Content Moderation</div>
+          <div class="dict-definition">Content moderation in AI refers to the systems and processes used to detect and prevent harmful, illegal, or policy-violating outputs from AI models. It includes both automated filters (algorithms that scan for dangerous keywords, violent content, or personal data leaks) and human review processes. AI-powered content moderation is also used on social media platforms to review user-generated posts at scale. Finding the right balance is difficult: overly strict moderation blocks legitimate requests, while lenient moderation allows genuine harm.</div>
+          <div class="dict-footer">
+            <span class="dict-tag">Limitations</span>
+            <div class="dict-source">
+              Source: <a href="https://milvus.io/ai-quick-reference/what-role-do-llm-guardrails-play-in-content-moderation" target="_blank" rel="noopener noreferrer">Milvus — LLM Guardrails and Content Moderation</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Dictionary No Results -->
+      <div class="no-results" id="dictNoResults" style="display: none;">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="8"/>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+          <line x1="8" y1="8" x2="14" y2="14"/>
+          <line x1="14" y1="8" x2="8" y2="14"/>
+        </svg>
+        <p>No terms match your search</p>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <a href="https://www.perplexity.ai/computer" target="_blank" rel="noopener noreferrer">
+        Created with Perplexity Computer
+      </a>
+    </footer>
+  </main>
+
+  <!-- Scroll to Top Button -->
+  <button class="scroll-top-btn" id="scrollTopBtn" aria-label="Scroll to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="18 15 12 9 6 15"/>
+    </svg>
+  </button>
+
+  <script src="./app.js"></script>
+</body>
+</html>
